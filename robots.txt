@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://diembaomoingay.pages.dev/sitemap.xml
