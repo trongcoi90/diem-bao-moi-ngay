@@ -34,6 +34,19 @@ Quy tắc:
 - Người Lao Động | https://nld.com.vn/rss/kinh-te.rss
 - Người Đưa Tin | https://www.nguoiduatin.vn/rss/kinh-te.rss
 
+## Pháp luật
+
+- VnExpress | https://vnexpress.net/rss/phap-luat.rss
+- Tuổi Trẻ | https://tuoitre.vn/rss/phap-luat.rss
+- Thanh Niên | https://thanhnien.vn/rss/phap-luat.rss
+- Dân Trí | https://dantri.com.vn/rss/phap-luat.rss
+- Vietnamnet | https://vietnamnet.vn/rss/phap-luat.rss
+- Zing News | https://zingnews.vn/rss/phap-luat.rss
+- Tiền Phong | https://tienphong.vn/rss/phap-luat.rss
+- VTC News | https://vtcnews.vn/rss/phap-luat.rss
+- Người Lao Động | https://nld.com.vn/rss/phap-luat.rss
+- Người Đưa Tin | https://www.nguoiduatin.vn/rss/phap-luat.rss
+
 ## Thể thao
 
 - VnExpress | https://vnexpress.net/rss/the-thao.rss
@@ -86,6 +99,7 @@ Quy tắc:
 - VOV (vov.vn/rss/*.rss): urllib 403 Forbidden; browser.open báo 404 — đường dẫn RSS không còn dùng được.
 - Tiền Phong: trả gzip dù không yêu cầu — script đã xử lý giải nén gzip.
 - Thanh Niên `tai-chinh-kinh-doanh.rss`: 404 — dùng `kinh-te.rss` thay thế.
+- Thanh Niên `phap-luat.rss`: 404 (kiểm chứng 05/12/2026) — mục Pháp luật vẫn đủ 12 tin từ 9 báo còn lại, chưa tìm được URL thay thế.
 - Vietnamnet `tin-moi-nhat.rss`: 404 — dùng feed từng chuyên mục.
 - Zing News `tin-moi.rss`: 404; `thoi-su.rss` còn tin cũ nhất 14/11/2025 nên bỏ.
 - Vietnamnet `cong-nghe.rss`: chỉ 36 tin, tin mới nhất từ 03/2025 nên bỏ.

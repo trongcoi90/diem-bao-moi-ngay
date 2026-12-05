@@ -110,3 +110,39 @@ User yêu cầu thêm 24h.com.vn, khoahoc.tv, Báo Người Lao Động, Báo Ng
   summary (1 tin thiếu tóm tắt là của Tuổi Trẻ, mục Đời sống — description
   trùng tiêu đề nên script bỏ, mẫu cũ từ bản đầu, không phải báo mới).
 - index.html KHÔNG cần sửa (đọc news.json chung, tên báo mới tự hiện).
+
+## Thêm chuyên mục Pháp luật + deploy Cloudflare Pages — 05/12/2026
+
+User xem web live, hỏi sao không có mục Pháp luật → thêm mục thứ 7.
+
+### Thay đổi code (12:24)
+
+- `update-news.py`: `CATEGORY_ORDER` thêm "Pháp luật" sau "Kinh tế".
+- `index.html`: `CATS` thêm "Pháp luật" sau "Kinh tế" (nút lọc + section render theo list này).
+- `sources.md`: thêm mục `## Pháp luật` với 10 feed (VnExpress, Tuổi Trẻ,
+  Thanh Niên, Dân Trí, Vietnamnet, Zing News, Tiền Phong, VTC News,
+  Người Lao Động, Người Đưa Tin — đều dạng `.../rss/phap-luat.rss`).
+
+### Lần chạy rebuild (05/12/2026 12:26)
+
+- Thời gian chạy: ~136 giây (63 feed). Tổng **84 tin** (7 mục × 12 tin).
+- `[Pháp luật] 12 tin (từ 10 feed)` — đủ 12 tin dù 1 feed lỗi.
+- Feed lỗi: Thanh Niên `phap-luat.rss` 404 (đã thử lại bằng curl, vẫn 404;
+  chưa tìm được URL thay thế — ghi trong sources.md).
+
+### Deploy Cloudflare Pages (user tự làm trên điện thoại, 11:56–12:20)
+
+- Repo GitHub public trongcoi90/diem-bao-moi-ngay đã có đủ file từ trước.
+- Cloudflare dashboard trên trình duyệt cloud KẸT xác minh Turnstile ở trang
+  đăng nhập (thử 5 lần tải lại + user tự qua xác minh + "Continue with Google"
+  đều lỗi, nút Sign in bị khóa) — user đăng nhập bằng điện thoại thì được.
+- Bài học: nút "Create application" mặc định tạo **Worker** (URL dài
+  `diembaomoingay.nguyentrong28041990.workers.dev`, user chê dài) — muốn
+  Pages phải bấm link nhỏ cuối trang tạo: **"Need to use the legacy Pages
+  workflow? Continue to Pages"** rồi mới Connect to Git.
+- Project Pages: **diembaomoingay**, nhánh main, Framework None, Build command
+  trống, Build output directory trống (= thư mục gốc) → live tại
+  **https://diembaomoingay.pages.dev/** (72 tin lúc deploy, 84 tin sau khi
+  thêm Pháp luật). Git-connected nên push lên main là Cloudflare tự deploy lại.
+- File `wrangler.toml` đã thêm vào repo (commit 11167df) lúc chuẩn bị đường
+  Worker — Pages không đọc file này, để đó vô hại, không cần xóa.

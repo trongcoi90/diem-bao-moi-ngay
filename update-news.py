@@ -31,7 +31,7 @@ VN_TZ = timezone(timedelta(hours=7))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
       "Accept-Encoding": "identity"}
 
-CATEGORY_ORDER = ["Thời sự", "Kinh tế", "Thể thao", "Giải trí", "Công nghệ", "Đời sống"]
+CATEGORY_ORDER = ["Thời sự", "Kinh tế", "Pháp luật", "Thể thao", "Giải trí", "Công nghệ", "Đời sống"]
 MAX_ITEMS_PER_FEED = 40        # chỉ xét N tin mới nhất của mỗi feed
 MAX_ITEMS_PER_CATEGORY = 12    # tối đa tin mỗi chuyên mục
 MAX_ITEMS_PER_SOURCE = 5       # tối đa tin cùng 1 báo trong 1 chuyên mục
