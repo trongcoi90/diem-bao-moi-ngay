@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Điểm Báo Mỗi Ngày — Tin mới nhất từ các báo lớn Việt Nam</title>
+<meta name="description" content="Điểm báo buổi sáng: tin mới nhất từ VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, Vietnamnet, Zing News, Tiền Phong, CafeF, VTC News. Chỉ tóm tắt tiêu đề, đọc đầy đủ tại báo gốc.">
+<meta property="og:title" content="Điểm Báo Mỗi Ngày">
+<meta property="og:description" content="Tin mới nhất buổi sáng từ các báo lớn Việt Nam — tiêu đề + tóm tắt ngắn, link về bài gốc.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f4f2; color: #1a1a1a; line-height: 1.55; }
+header { background: #b91c1c; color: #fff; padding: 22px 16px 18px; text-align: center; }
+header h1 { margin: 0 0 4px; font-size: 30px; line-height: 1.2; }
+header p { margin: 0; color: #fecaca; font-size: 15px; }
+main { max-width: 900px; margin: 0 auto; padding: 0 14px 24px; }
+/* Vị trí quảng cáo — xem ghi chú MONETAG trong code */
+.ad-slot { margin: 16px auto; max-width: 900px; border: 2px dashed #cbd5e1; border-radius: 10px; background: #fff; color: #64748b; text-align: center; padding: 18px 12px; font-size: 14px; }
+.ad-slot strong { display: block; color: #334155; font-size: 15px; margin-bottom: 2px; }
+.controls { position: sticky; top: 0; z-index: 10; background: #f4f4f2; padding: 12px 0 8px; }
+#search { width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid #d4d4d4; background: #fff; color: #1a1a1a; font-size: 16px; }
+.cats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.cats button { padding: 8px 15px; border-radius: 20px; border: 1px solid #d4d4d4; background: #fff; color: #1a1a1a; cursor: pointer; font-size: 14px; }
+.cats button.active { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+section.cat { margin-top: 20px; }
+section.cat h2 { font-size: 20px; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 2px solid #b91c1c; }
+section.cat h2 span { color: #78716c; font-size: 14px; font-weight: normal; }
+.card { background: #fff; border: 1px solid #e7e5e4; border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+.card h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.4; }
+.card h3 a { color: #1a1a1a; text-decoration: none; }
+.card h3 a:hover { color: #b91c1c; text-decoration: underline; }
+.card .meta { font-size: 13px; color: #78716c; margin: 0 0 6px; }
+.card .meta b { color: #b91c1c; }
+.card p { margin: 0; font-size: 14.5px; color: #44403c; }
+#empty { text-align: center; color: #78716c; padding: 30px 0; }
+#donate { max-width: 900px; margin: 28px auto 0; padding: 20px 16px; text-align: center; background: #fff; border: 1px solid #e7e5e4; border-radius: 12px; }
+#donate h2 { margin: 0 0 8px; font-size: 19px; }
+#donate img { width: 180px; height: 180px; object-fit: contain; background: #fff; border-radius: 10px; }
+.donate-name { font-weight: bold; margin: 8px 0 4px; }
+#donate p { margin: 4px 0; color: #57534e; font-size: 14px; }
+footer { text-align: center; padding: 18px 14px 26px; color: #78716c; font-size: 13px; }
+footer a { color: #b91c1c; }
+@media (max-width: 600px) {
+  header h1 { font-size: 24px; }
+  .card h3 { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>📰 Điểm Báo Mỗi Ngày</h1>
+<p id="dateline">Tin mới nhất buổi sáng từ các báo lớn Việt Nam</p>
+</header>
+<main>
+<!-- MONETAG: DÁN MÃ MONETAG TẠI ĐÂY — chờ user gửi mã zone (banner đầu trang, dưới tiêu đề).
+     Khi có mã zone, thay toàn bộ khối div.ad-slot này bằng code quảng cáo Monetag. -->
+<div class="ad-slot" id="ad-top">
+<strong>Vị trí quảng cáo</strong>
+Banner đầu trang — chờ mã Monetag (user gửi mã zone sau)
+</div>
+
+<div class="controls">
+<input id="search" type="search" placeholder="Tìm tin theo tiêu đề...">
+<div class="cats" id="cats"></div>
+</div>
+
+<div id="list"></div>
+<p id="empty" hidden>Không tìm thấy tin phù hợp.</p>
+
+<!-- MONETAG: DÁN MÃ MONETAG TẠI ĐÂY — chờ user gửi mã zone (banner giữa danh sách tin).
+     Khối này được chèn bằng JavaScript sau chuyên mục thứ 3; khi có mã zone, thay
+     toàn bộ khối div.ad-slot này bằng code quảng cáo Monetag. -->
+</main>
+
+<section id="donate">
+<h2>Ủng hộ web</h2>
+<img src="assets/qr-donate.png" alt="Mã QR ủng hộ web">
+<p class="donate-name">NGUYEN VAN TRONG</p>
+<p>QR nhận tiền từ mọi ứng dụng chuyển tiền</p>
+</section>
+
+<footer>
+<p>Tin chỉ tóm tắt tiêu đề + mô tả ngắn — đọc đầy đủ tại báo gốc qua link từng tin.</p>
+<p>Nguồn: RSS VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, Vietnamnet, Zing News, Tiền Phong, CafeF, VTC News.</p>
+<p>© 2026 Điểm Báo Mỗi Ngày</p>
+</footer>
+
+<script>
+var CATS = ["Thời sự", "Kinh tế", "Thể thao", "Giải trí", "Công nghệ", "Đời sống"];
+var WEEKDAYS = ["Chủ Nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
+var data = null, activeCat = "all", query = "";
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+function renderCats() {
+  var counts = {};
+  CATS.forEach(function (c) { counts[c] = (data.categories[c] || []).length; });
+  var html = '<button data-cat="all" class="' + (activeCat === "all" ? "active" : "") + '">Tất cả (' + data.total + ')</button>';
+  CATS.forEach(function (c) {
+    html += '<button data-cat="' + esc(c) + '" class="' + (activeCat === c ? "active" : "") + '">' + esc(c) + ' (' + counts[c] + ')</button>';
+  });
+  document.getElementById("cats").innerHTML = html;
+  document.querySelectorAll("#cats button").forEach(function (b) {
+    b.addEventListener("click", function () { activeCat = b.getAttribute("data-cat"); render(); });
+  });
+}
+
+function render() {
+  renderCats();
+  var list = document.getElementById("list");
+  var html = "", shown = 0, secIndex = 0;
+  CATS.forEach(function (cat) {
+    if (activeCat !== "all" && activeCat !== cat) return;
+    var items = (data.categories[cat] || []).filter(function (n) {
+      return !query || n.title.toLowerCase().indexOf(query) !== -1;
+    });
+    if (!items.length) return;
+    shown += items.length;
+    html += '<section class="cat"><h2>' + esc(cat) + ' <span>' + items.length + ' tin</span></h2>';
+    items.forEach(function (n) {
+      html += '<article class="card"><h3><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a></h3>'
+        + '<p class="meta"><b>' + esc(n.source) + '</b> &middot; ' + esc(n.published_display) + '</p>'
+        + (n.summary ? '<p>' + esc(n.summary) + '</p>' : '')
+        + '</article>';
+    });
+    html += '</section>';
+    secIndex++;
+    // MONETAG: DÁN MÃ MONETAG TẠI ĐÂY — chờ user gửi mã zone (banner giữa danh sách, sau chuyên mục thứ 3).
+    if (secIndex === 3) {
+      html += '<div class="ad-slot"><strong>Vị trí quảng cáo</strong>Banner giữa danh sách — chờ mã Monetag (user gửi mã zone sau)</div>';
+    }
+  });
+  list.innerHTML = html;
+  document.getElementById("empty").hidden = shown > 0;
+}
+
+fetch("news.json")
+  .then(function (r) { return r.json(); })
+  .then(function (json) {
+    data = json;
+    var d = new Date(json.date + "T12:00:00+07:00");
+    var wd = WEEKDAYS[d.getDay()];
+    var dd = json.date.split("-").reverse().join("/");
+    var upd = (json.updated_at || "").slice(11, 16);
+    document.getElementById("dateline").textContent =
+      wd + ", " + dd + " — cập nhật lúc " + upd + " — " + json.total + " tin mới";
+    document.title = "Điểm Báo Mỗi Ngày — " + dd;
+    render();
+  })
+  .catch(function () {
+    document.getElementById("list").innerHTML =
+      '<p id="empty">Chưa tải được tin mới, vui lòng tải lại trang.</p>';
+  });
+
+document.getElementById("search").addEventListener("input", function (e) {
+  query = e.target.value.trim().toLowerCase();
+  if (data) render();
+});
+</script>
+</body>
+</html>
