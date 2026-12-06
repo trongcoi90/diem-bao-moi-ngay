@@ -16,6 +16,7 @@
 <meta name="description" content="Điểm báo buổi sáng: tin mới nhất từ VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, Vietnamnet, Zing News, Tiền Phong, CafeF, VTC News. Chỉ tóm tắt tiêu đề, đọc đầy đủ tại báo gốc.">
 <meta name="google-site-verification" content="7lJ97K5ArMJfeklMaLgTbpmON2BB9u-4Wwe-LEmwqAM">
 <meta name="monetag" content="9d339bf534654700c0e9f83e78e08783">
+<script>(function(s){s.dataset.zone='12436413',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 <meta property="og:title" content="Điểm Báo Mỗi Ngày">
 <meta property="og:description" content="Tin mới nhất buổi sáng từ các báo lớn Việt Nam — tiêu đề + tóm tắt ngắn, link về bài gốc.">
 <meta property="og:type" content="website">
@@ -71,13 +72,6 @@ footer a { color: #b91c1c; }
 <p id="dateline">Tin mới nhất buổi sáng từ các báo lớn Việt Nam</p>
 </header>
 <main>
-<!-- MONETAG: DÁN MÃ MONETAG TẠI ĐÂY — chờ user gửi mã zone (banner đầu trang, dưới tiêu đề).
-     Khi có mã zone, thay toàn bộ khối div.ad-slot này bằng code quảng cáo Monetag. -->
-<div class="ad-slot" id="ad-top">
-<strong>Vị trí quảng cáo</strong>
-Banner đầu trang — chờ mã Monetag (user gửi mã zone sau)
-</div>
-
 <div class="share">Chia sẻ web này:
 <a class="fb" href="https://www.facebook.com/sharer/sharer.php?u=https://diembaomoingay.pages.dev/" target="_blank" rel="noopener">Facebook</a>
 <button class="copy" id="copy-link" type="button">Sao chép link</button>
@@ -91,9 +85,6 @@ Banner đầu trang — chờ mã Monetag (user gửi mã zone sau)
 <div id="list"></div>
 <p id="empty" hidden>Không tìm thấy tin phù hợp.</p>
 
-<!-- MONETAG: DÁN MÃ MONETAG TẠI ĐÂY — chờ user gửi mã zone (banner giữa danh sách tin).
-     Khối này được chèn bằng JavaScript sau chuyên mục thứ 3; khi có mã zone, thay
-     toàn bộ khối div.ad-slot này bằng code quảng cáo Monetag. -->
 </main>
 
 <section id="donate">
@@ -153,10 +144,6 @@ function render() {
     });
     html += '</section>';
     secIndex++;
-    // MONETAG: DÁN MÃ MONETAG TẠI ĐÂY — chờ user gửi mã zone (banner giữa danh sách, sau chuyên mục thứ 3).
-    if (secIndex === 3) {
-      html += '<div class="ad-slot"><strong>Vị trí quảng cáo</strong>Banner giữa danh sách — chờ mã Monetag (user gửi mã zone sau)</div>';
-    }
   });
   list.innerHTML = html;
   document.getElementById("empty").hidden = shown > 0;
