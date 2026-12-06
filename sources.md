@@ -1,6 +1,6 @@
 # Nguồn tin RSS — Điểm Báo Mỗi Ngày
 
-Web gom tin mới nhất từ RSS các báo lớn Việt Nam, cập nhật mỗi sáng.
+Web gom tin mới nhất từ RSS các báo lớn Việt Nam, cập nhật 3 lần/ngày (6h, 12h, 16h).
 Script `update-news.py` đọc trực tiếp file này (dòng `- Tên báo | URL`) làm nguồn feed.
 
 Quy tắc:
@@ -58,6 +58,7 @@ Quy tắc:
 - Tiền Phong | https://tienphong.vn/rss/the-thao.rss
 - Người Lao Động | https://nld.com.vn/rss/the-thao.rss
 - Người Đưa Tin | https://www.nguoiduatin.vn/rss/the-thao.rss
+- Thể Thao 247 | https://thethao247.vn/trang-chu.rss
 
 ## Giải trí
 
@@ -111,3 +112,8 @@ Quy tắc:
 - khoahoc.tv: chỉ có 1 feed chung `https://khoahoc.tv/rss` (40 tin, không chia chuyên mục, item không có `<category>`) → gom hết vào Công nghệ. Feed trả HTTP 302 nhưng body chính là RSS — script đã xử lý riêng (không theo redirect khi body là RSS, xem `_fetch_bytes` trong update-news.py).
 - Người Lao Động (nld.com.vn): feed 301 sang `tuoitre.vn/nld/rss/*.rss` (báo đã chuyển lên nền tảng Tuổi Trẻ; trang chủ nld.com.vn redirect về tuoitre.vn/tto-nld.htm) — script tự theo redirect. Feed cập nhật RẤT CHẬM: phần lớn tin trong feed là kho cũ từ 06/2026, mỗi mục chỉ có 0-1 tin trong 24h (kiểm chứng 05/12/2026: thoi-su mới nhất 01/12, kinh-te 29/11, giai-tri 02/12, doi-song 02/12, khoa-hoc 02/12, chỉ the-thao có 1 tin hôm nay). Không có feed `cong-nghe.rss` (404) → dùng `khoa-hoc.rss` cho Công nghệ. Feed `suc-khoe.rss` lấy được nhưng không thuộc 6 chuyên mục nên chưa dùng.
 - Người Đưa Tin (nguoiduatin.vn): `thoi-su.rss` 404 → dùng `xa-hoi.rss` cho Thời sự. Các feed còn lại (kinh-te, the-thao, giai-tri, cong-nghe, doi-song) đều 200, 50 tin/feed, tin mới trong ngày.
+
+## Bổ sung 07/12/2026 — Thể Thao 247 + cập nhật 3 lần/ngày
+
+- Thể Thao 247 (thethao247.vn): feed dùng `https://thethao247.vn/trang-chu.rss` (25 tin, mới nhất vài phút trước khi kiểm tra) → mục Thể thao. Lưu ý: URL kiểu `thethao247.vn/rss` 301 về 404, `/rss/*.rss` 403 — feed đúng nằm ở gốc, dạng `https://thethao247.vn/<chuyen-muc>.rss` (vd `bong-da.rss`, `trang-chu.rss`); danh sách đầy đủ ở https://thethao247.vn/rss.html.
+- Từ 07/12/2026 web cập nhật 3 lần/ngày (6h, 12h, 16h) thay vì chỉ 6h sáng.
