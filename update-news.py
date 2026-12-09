@@ -5,6 +5,8 @@ Chạy:  python3 update-news.py
   - Đọc danh sách feed từ sources.md (dòng "- Tên báo | URL" dưới tiêu đề "## Chuyên mục").
   - Fetch từng feed, chỉ lấy tin trong 24 giờ gần nhất.
   - Loại trùng: cùng link, hoặc tiêu đề tương tự nhau (cùng sự kiện nhiều báo đưa).
+  - Mục ghim trong pinned.json (nếu có) được chèn lên ĐẦU chuyên mục tương
+    ứng sau khi gom RSS, không tính vào giới hạn 12 tin/chuyên mục.
   - Ghi news.json cho ngày hôm nay + in log số tin mỗi báo.
 
 Chỉ dùng thư viện chuẩn Python (urllib, xml.etree, html, re, json, difflib).
@@ -26,6 +28,7 @@ from email.utils import parsedate_to_datetime
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SOURCES_MD = os.path.join(BASE_DIR, "sources.md")
 NEWS_JSON = os.path.join(BASE_DIR, "news.json")
+PINNED_JSON = os.path.join(BASE_DIR, "pinned.json")
 
 VN_TZ = timezone(timedelta(hours=7))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
@@ -183,6 +186,65 @@ def norm_title(title):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def _parse_pin_date(raw, fallback):
+    """Parse pinned_on (YYYY-MM-DD hoặc ISO datetime) -> date. Lỗi -> fallback."""
+    if raw:
+        try:
+            dt = datetime.fromisoformat(str(raw).strip().replace("Z", "+00:00"))
+            return dt.date() if isinstance(dt, datetime) else dt
+        except ValueError:
+            pass
+    return fallback
+
+
+def read_pinned():
+    """Đọc pinned.json -> list mục ghim (đúng format mục trong news.json,
+    kèm "category" tùy chọn, mặc định "Thời sự", và "pinned_on" là ngày ghim).
+    Trả [] nếu file không có hoặc lỗi. Mục ghim do người viết tay, không qua
+    lọc 24h và không tính vào giới hạn tin/chuyên mục của RSS.
+    Quy tắc ghim (user chốt 09/12/2026): tối đa 4 bài mới nhất ở đầu mục Thời
+    sự; bài ghim giữ 4 ngày kể từ ngày ghim (pinned_on), sau 4 ngày tự gỡ;
+    khi thêm bài thứ 5 thì gỡ bài cũ nhất kể cả khi chưa đủ 4 ngày. Hạn tính
+    từ ngày ghim, không phải ngày đăng của bài gốc — video cần 1-2 ngày mới
+    lên xu hướng nên bài ghim phải sống qua mọi lần cập nhật tự động."""
+    if not os.path.exists(PINNED_JSON):
+        return []
+    try:
+        with open(PINNED_JSON, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError) as e:
+        print(f"  WARN pinned.json lỗi, bỏ qua: {e}")
+        return []
+    if isinstance(data, dict):
+        data = [data]
+    if not isinstance(data, list):
+        return []
+    try:
+        mtime = datetime.fromtimestamp(os.path.getmtime(PINNED_JSON), tz=VN_TZ).date()
+    except OSError:
+        mtime = datetime.now(VN_TZ).date()
+    pinned = []
+    for it in data:
+        if not isinstance(it, dict) or not it.get("title") or not it.get("url"):
+            continue
+        cat = it.get("category") or "Thời sự"
+        if cat not in CATEGORY_ORDER:
+            cat = "Thời sự"
+        pin_date = _parse_pin_date(it.get("pinned_on") or it.get("pinned_at"), mtime)
+        pinned.append({
+            "title": it["title"],
+            "summary": it.get("summary", ""),
+            "url": it["url"],
+            "source": it.get("source", ""),
+            "published_at": it.get("published_at", ""),
+            "published_display": it.get("published_display", ""),
+            "category": cat,
+            "pinned_on": pin_date.isoformat(),
+            "_pin_date": pin_date,
+        })
+    return pinned
+
+
 def is_duplicate(candidate, kept):
     """Trùng nếu cùng link, hoặc tiêu đề tương tự >= 0.75 với tin đã giữ."""
     n = norm_title(candidate["title"])
@@ -252,6 +314,35 @@ def main():
             ),
         } for it in kept]
         print(f"[{cat}] {len(kept)} tin (từ {len(feeds)} feed)")
+
+    # Mục ghim (pinned.json): chèn lên ĐẦU chuyên mục tương ứng, không tính
+    # vào giới hạn 12 tin/chuyên mục của RSS, loại trùng theo URL với tin RSS.
+    # Cập nhật tự động KHÔNG BAO GIỜ xóa bài ghim — chỉ 2 quy tắc sau mới gỡ:
+    # tối đa 4 bài mới nhất (thêm bài thứ 5 thì gỡ bài cũ nhất kể cả khi chưa
+    # đủ 4 ngày), và bài ghim quá 4 ngày kể từ ngày ghim (pinned_on) tự gỡ.
+    pinned = read_pinned()
+    today_d = now.date()
+    fresh = [p for p in pinned if (today_d - p["_pin_date"]).days <= 4]
+    fresh.sort(key=lambda p: p["_pin_date"], reverse=True)
+    fresh = fresh[:4]
+    if len(fresh) != len(pinned):
+        kept_urls = {p["url"] for p in fresh}
+        remaining = [p for p in pinned if p["url"] in kept_urls]
+        with open(PINNED_JSON, "w", encoding="utf-8") as f:
+            json.dump([{k: v for k, v in p.items() if not k.startswith("_")}
+                       for p in remaining], f, ensure_ascii=False, indent=2)
+        print(f"[GHIM] đã gỡ {len(pinned) - len(fresh)} mục hết hạn/vượt giới hạn khỏi pinned.json")
+    # Duyệt ngược để giữ đúng thứ tự (mới nhất lên đầu) sau khi insert(0).
+    for pin in reversed(fresh):
+        cat = pin.pop("category", "Thời sự")
+        pin.pop("_pin_date", None)
+        pin.pop("pinned_on", None)
+        items = out_categories.setdefault(cat, [])
+        if any(it["url"] == pin["url"] for it in items):
+            print(f"[GHIM] bỏ qua (trùng URL): {pin['title'][:60]}")
+            continue
+        items.insert(0, pin)
+        print(f"[GHIM] {cat}: {pin['title'][:60]}")
 
     total = sum(len(v) for v in out_categories.values())
     data = {
