@@ -1,9 +1,17 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T11:58:25+07:00",
-  "total": 85,
+  "updated_at": "2026-12-10T13:19:47+07:00",
+  "total": 86,
   "categories": {
     "Thời sự": [
+      {
+        "title": "Trung Quốc bồi đắp đảo nhân tạo khổng lồ tại đá Hải Sâm, Việt Nam kiên quyết phản đối",
+        "summary": "Chỉ trong khoảng 6 tháng, Trung Quốc đã bồi đắp hơn 600 ha đất mới tại đá Hải Sâm, quần đảo Hoàng Sa, cùng hơn 50 công trình và nền đường băng dài khoảng 2.700m. Việt Nam khẳng định mọi hoạt động không được phép đều phi pháp và vô giá trị.",
+        "url": "https://diembaomoingay.pages.dev/bai/da-hai-sam.html",
+        "source": "Tin Nóng Việt Nam",
+        "published_at": "2026-12-10T13:15:00+07:00",
+        "published_display": "10/12 13:15"
+      },
       {
         "title": "Mỹ: Campuchia tịch thu 3 tàu chở hàng Triều Tiên vi phạm lệnh trừng phạt LHQ",
         "summary": "Tài liệu chính phủ Mỹ cho biết Campuchia đã tịch thu 3 tàu chở hàng có nguồn gốc Triều Tiên, vi phạm nghị quyết trừng phạt của Hội đồng Bảo an LHQ. Văn bản không nêu tên tàu, thời điểm tịch thu hay loại hàng trên tàu.",
@@ -13,201 +21,257 @@
         "published_display": "04/12 00:36"
       },
       {
-        "title": "Triển lãm Quốc phòng là không gian để minh bạch hóa năng lực tự vệ chính đáng",
-        "summary": "Tổng Bí thư, Chủ tịch nước khẳng định Triển lãm Quốc phòng không nhằm phô trương sức mạnh quân sự, mà là không gian để minh bạch hóa năng lực tự vệ chính đáng.",
-        "url": "https://vtcnews.vn/trien-lam-quoc-phong-la-khong-gian-de-minh-bach-hoa-nang-luc-tu-ve-chinh-dang-ar1056247.html",
+        "title": "Cận cảnh tàu ngầm TN-03 do Việt Nam nghiên cứu, sản xuất",
+        "summary": "Tàu ngầm TN-03 dài 12,8m, rộng gần 3m do Việt Nam nghiên cứu, sản xuất, lần đầu được giới thiệu tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+        "url": "https://vtcnews.vn/can-canh-tau-ngam-tn-03-do-viet-nam-nghien-cuu-san-xuat-ar1056626.html",
         "source": "VTC News",
-        "published_at": "2026-12-10T11:27:10+07:00",
-        "published_display": "11:27"
+        "published_at": "2026-12-10T13:13:08+07:00",
+        "published_display": "13:13"
       },
       {
-        "title": "Bộ 3 USV cảm tử trên biển do Việt Nam chế tạo lần đầu xuất hiện",
-        "summary": "Lần đầu tiên, bộ 3 xuồng không người lái cảm tử (USV) XKNL-01, XKNL-02 và XKNL-03 do Việt Nam nghiên cứu, thiết kế xuất hiện tại Triển lãm Quốc phòng quốc tế…",
-        "url": "https://thanhnien.vn/bo-3-usv-cam-tu-tren-bien-do-viet-nam-che-tao-lan-dau-xuat-hien-185261210104640195.htm",
+        "title": "CSGT TP.HCM phạt nhiều người đi bộ vì leo dải phân cách băng qua đường",
+        "summary": "Nhiều người đi bộ ở TP.HCM bị CSGT xử phạt không lập biên bản vì leo dải phân cách để sang đường, với mức phạt 200.000 đồng mỗi trường hợp.",
+        "url": "https://thanhnien.vn/csgt-tphcm-phat-nhieu-nguoi-di-bo-vi-leo-dai-phan-cach-bang-qua-duong-185261210123540801.htm",
         "source": "Thanh Niên",
-        "published_at": "2026-12-10T11:17:00+07:00",
-        "published_display": "11:17"
+        "published_at": "2026-12-10T13:13:00+07:00",
+        "published_display": "13:13"
       },
       {
-        "title": "TP.HCM đẩy mạnh ứng dụng trí tuệ nhân tạo, phát triển kỹ năng số cho người dân",
-        "summary": "Sáng 10.12, UBND TP.HCM phối hợp với UNESCO tổ chức Hội nghị thành phố học tập ASEAN và các đối tác khu vực năm 2026, thu hút 1.200 đại biểu, gồm các chuyên…",
-        "url": "https://thanhnien.vn/tphcm-day-manh-ung-dung-tri-tue-nhan-tao-phat-trien-ky-nang-so-cho-nguoi-dan-185261210103528144.htm",
+        "title": "Nghề lái xe khách: Từ những chuyến xe than đến giấc mơ đường dài",
+        "summary": "Qua nhiều thập niên, từ những chiếc xe khách cũ kỹ chạy bằng than đến xe giường nằm, limousine hiện đại, ngành vận tải đã trải qua một cuộc chuyển mình sâu sắc.",
+        "url": "https://thanhnien.vn/nghe-lai-xe-khach-tu-nhung-chuyen-xe-than-den-giac-mo-duong-dai-185261203094147188.htm",
         "source": "Thanh Niên",
-        "published_at": "2026-12-10T11:12:00+07:00",
-        "published_display": "11:12"
+        "published_at": "2026-12-10T13:10:00+07:00",
+        "published_display": "13:10"
       },
       {
-        "title": "Lan tỏa giá trị văn hóa biển, đảo, quảng bá hình ảnh Việt Nam ra thế giới",
-        "summary": "Không chỉ giới thiệu tiềm năng, lợi thế kinh tế biển, Việt Nam sẽ tăng cường quảng bá các giá trị văn hóa, di sản biển, đảo, mở rộng giao lưu và hợp tác quốc…",
-        "url": "https://www.nguoiduatin.vn/lan-toa-gia-tri-van-hoa-bien-dao-quang-ba-hinh-anh-viet-nam-ra-the-gioi-204261210105041212.htm",
-        "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T11:06:00+07:00",
-        "published_display": "11:06"
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự thượng đỉnh G20: Nâng tầm vị thế quốc gia, củng cố quan hệ Việt - Mỹ",
+        "summary": "Chuyến công tác Mỹ sắp tới của Tổng Bí thư, Chủ tịch nước Tô Lâm \"có ý nghĩa quan trọng chiến lược\" cả đối ngoại đa phương lẫn song phương.",
+        "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-thuong-dinh-g20-nang-tam-vi-the-quoc-gia-cung-co-quan-he-viet-my-100261210102536252.htm",
+        "source": "Tuổi Trẻ",
+        "published_at": "2026-12-10T13:09:00+07:00",
+        "published_display": "13:09"
       },
       {
-        "title": "3 thiếu nữ tìm mua đao, đăng ảnh lên mạng 'tuyên chiến' với đối phương",
-        "summary": "Do mâu thuẫn với một nhóm thanh thiếu niên, 3 thiếu nữ ở Hà Tĩnh đã tìm mua đao, chụp ảnh đăng lên mạng xã hội kèm những lời lẽ khiêu khích. Công an đã kịp…",
-        "url": "https://vietnamnet.vn/3-thieu-nu-mua-dao-dang-anh-len-mang-tuyen-chien-doi-phuong-2583734.html",
-        "source": "Vietnamnet",
-        "published_at": "2026-12-10T10:55:01+07:00",
-        "published_display": "10:55"
-      },
-      {
-        "title": "Sau khi uống rượu, 3 nữ cán bộ xã ở Thanh Hóa đánh nhau tại công sở",
-        "summary": "Sau khi uống rượu vào buổi trưa, 3 nữ cán bộ xã Yên Khương (Thanh Hóa) đã cãi vã, đánh nhau tại công sở.",
-        "url": "https://vietnamnet.vn/sau-khi-uong-ruou-3-nu-can-bo-xa-o-thanh-hoa-danh-nhau-tai-cong-so-2583376.html",
-        "source": "Vietnamnet",
-        "published_at": "2026-12-10T10:51:34+07:00",
-        "published_display": "10:51"
-      },
-      {
-        "title": "Công an Vĩnh Long bắt nhanh nghi phạm giết vợ cũ",
-        "summary": "Người đàn ông ở Vĩnh Long dùng dao giết vợ cũ rồi trốn khỏi hiện trường, sau đó bị lực lượng công an bắt giữ.",
-        "url": "https://thanhnien.vn/cong-an-vinh-long-bat-nhanh-nghi-pham-giet-vo-cu-185261210100248193.htm",
+        "title": "Mỗi bác sĩ tại Huế về cơ sở được hỗ trợ hơn 500 triệu đồng",
+        "summary": "HĐND thành phố Huế đã xem xét, thông qua các nghị quyết về phân bổ ngân sách năm 2027, đầu tư hạ tầng, tăng chi cho giáo dục, đặc biệt là chính sách thu hút…",
+        "url": "https://thanhnien.vn/moi-bac-si-tai-hue-ve-co-so-duoc-ho-tro-hon-500-trieu-dong-185261210112353175.htm",
         "source": "Thanh Niên",
-        "published_at": "2026-12-10T10:51:00+07:00",
-        "published_display": "10:51"
+        "published_at": "2026-12-10T13:03:00+07:00",
+        "published_display": "13:03"
       },
       {
-        "title": "Bắt tạm giam thiếu niên 14 tuổi hiếp dâm bé gái 9 tuổi",
-        "summary": "Lợi dụng lúc bé gái 9 tuổi đi vệ sinh một mình tại nhà vệ sinh công cộng, thiếu niên 14 tuổi ở Đồng Nai đã khống chế, đe dọa rồi thực hiện hành vi hiếp dâm.",
-        "url": "https://vietnamnet.vn/bat-tam-giam-thieu-nien-14-tuoi-hiep-dam-be-gai-9-tuoi-2583745.html",
-        "source": "Vietnamnet",
-        "published_at": "2026-12-10T10:48:36+07:00",
-        "published_display": "10:48"
+        "title": "Cận cảnh chiến hạm của Hải quân Nga cập cảng Tiên Sa",
+        "summary": "Biên đội tàu Hải quân Liên bang Nga gồm 2 tàu, cùng 779 sĩ quan, thủy thủ, vừa cập cảng Tiên Sa, TP Đà Nẵng.",
+        "url": "https://vtcnews.vn/can-canh-chien-ham-cua-hai-quan-nga-cap-cang-tien-sa-ar1056619.html",
+        "source": "VTC News",
+        "published_at": "2026-12-10T12:44:36+07:00",
+        "published_display": "12:44"
       },
       {
-        "title": "Tổng Bí thư, Chủ tịch nước: Triển lãm quốc phòng nhằm minh bạch năng lực tự vệ",
-        "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm khẳng định Triển lãm Quốc phòng 2026 là cơ hội minh bạch hóa năng lực tự vệ chính đáng, xây dựng lòng tin và ngăn ngừa nguy…",
-        "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-trien-lam-quoc-phong-nham-minh-bach-nang-luc-tu-ve-5154529.html",
+        "title": "Chủ tịch UBND tỉnh Quảng Ngãi: Năm 2027 phải tăng tốc ngay từ ngày đầu tiên",
+        "summary": "Ông Nguyễn Đức Tâm, Chủ tịch UBND tỉnh Quảng Ngãi nhìn nhận nhiều chỉ tiêu phát triển kinh tế - xã hội chưa tương xứng với tiềm năng, đặc biệt là vốn đầu tư…",
+        "url": "https://thanhnien.vn/chu-tich-ubnd-tinh-quang-ngai-nam-2027-phai-tang-toc-ngay-tu-ngay-dau-tien-185261210114004309.htm",
+        "source": "Thanh Niên",
+        "published_at": "2026-12-10T12:43:00+07:00",
+        "published_display": "12:43"
+      },
+      {
+        "title": "Sử dụng chưa đầy 1 năm, cao tốc Bắc - Nam qua Phú Yên đã xuất hiện nhiều ổ gà, ổ voi",
+        "summary": "Tuyến cao tốc Bắc - Nam qua phía Đông tỉnh Đắk Lắk (trước là Phú Yên) mới đưa vào khai thác chưa đầy một năm nhưng mặt đường đã xuất hiện nhiều ổ gà, ổ voi,…",
+        "url": "https://tuoitre.vn/su-dung-chua-day-1-nam-cao-toc-bac-nam-qua-phu-yen-da-xuat-hien-nhieu-o-ga-o-voi-100261210112547744.htm",
+        "source": "Tuổi Trẻ",
+        "published_at": "2026-12-10T12:40:00+07:00",
+        "published_display": "12:40"
+      },
+      {
+        "title": "Lực lượng cảnh vệ bảo vệ tuyệt đối an toàn Hội nghị ISOM APEC 2027",
+        "summary": "Thành công trong công tác bảo đảm an ninh, an toàn Hội nghị ISOM APEC 2027 tiếp tục khẳng định vai trò, trách nhiệm và uy tín của lực lượng cảnh vệ trong mắt…",
+        "url": "https://thanhnien.vn/luc-luong-canh-ve-bao-ve-tuyet-doi-an-toan-hoi-nghi-isom-apec-2027-185261210120212928.htm",
+        "source": "Thanh Niên",
+        "published_at": "2026-12-10T12:39:00+07:00",
+        "published_display": "12:39"
+      },
+      {
+        "title": "Ra mắt hai tổ hợp tên lửa đối hạm, đối đất",
+        "summary": "Sau gần 10 năm nghiên cứu, hai tổ hợp tên lửa đối hạm Vân Phong và đối đất Cổ Loa do Việt Nam tự phát triển được giới thiệu tại Triển lãm Quốc phòng quốc tế…",
+        "url": "https://vnexpress.net/ra-mat-hai-to-hop-ten-lua-doi-ham-doi-dat-5154407.html",
         "source": "VnExpress",
-        "published_at": "2026-12-10T10:45:37+07:00",
-        "published_display": "10:45"
+        "published_at": "2026-12-10T12:38:42+07:00",
+        "published_display": "12:38"
       },
       {
-        "title": "Hy hữu, con lươn trong bàng quang người đàn ông 69 tuổi ở TP.HCM",
-        "summary": "Các bác sĩ Bệnh viện Nhân dân Gia Định đã nội soi lấy con lươn trong bàng quang người đàn ông 69 tuổi sau 2 ngày người này đưa lươn vào niệu đạo.",
-        "url": "https://thanhnien.vn/hy-huu-con-luon-trong-bang-quang-nguoi-dan-ong-69-tuoi-o-tphcm-185261210101214564.htm",
-        "source": "Thanh Niên",
-        "published_at": "2026-12-10T10:45:00+07:00",
-        "published_display": "10:45"
+        "title": "Nghệ An có 20.000 người qua đời mỗi năm nhưng chưa có đài hỏa táng",
+        "summary": "Mỗi năm, hơn 10.000 người dân Nghệ An qua đời phải đưa thi hài đến các cơ sở hỏa táng ở Thanh Hóa, Hà Tĩnh. Tỉnh đang tính đến phương án sử dụng ngân sách đầu…",
+        "url": "https://tuoitre.vn/nghe-an-co-20000-nguoi-qua-doi-moi-nam-nhung-chua-co-dai-hoa-tang-100261210112926162.htm",
+        "source": "Tuổi Trẻ",
+        "published_at": "2026-12-10T12:35:00+07:00",
+        "published_display": "12:35"
       },
       {
-        "title": "TP.HCM công nhận đô thị loại III với 29 xã, tạo tiền đề lên phường",
-        "summary": "TP.HCM công nhận 29 xã đạt chuẩn đô thị loại III, tạo thêm cơ sở pháp lý để hoàn thiện hồ sơ trình cấp thẩm quyền thành lập phường.",
-        "url": "https://thanhnien.vn/tphcm-cong-nhan-do-thi-loai-iii-voi-29-xa-tao-tien-de-len-phuong-185261210095620322.htm",
-        "source": "Thanh Niên",
-        "published_at": "2026-12-10T10:34:00+07:00",
-        "published_display": "10:34"
-      },
-      {
-        "title": "Chủ tịch tỉnh Quảng Ngãi: Kiểm điểm người đứng đầu khi không hoàn thành nhiệm vụ",
-        "summary": "Chủ tịch UBND tỉnh Quảng Ngãi khẳng định, trường hợp cơ quan, địa phương nào không hoàn thành nhiệm vụ, người đứng đầu phải kiểm điểm.",
-        "url": "https://vtcnews.vn/chu-tich-tinh-quang-ngai-kiem-diem-nguoi-dung-dau-khi-khong-hoan-thanh-nhiem-vu-ar1056573.html",
-        "source": "VTC News",
-        "published_at": "2026-12-10T10:31:00+07:00",
-        "published_display": "10:31"
+        "title": "Cảnh sát xác định được tài xế lái xe tải vượt ẩu ở Lâm Đồng",
+        "summary": "(Dân trí) - Tại cơ quan công an, tài xế sinh năm 1978 thừa nhận điều khiển xe vượt ẩu, gây mất an toàn giao thông.",
+        "url": "https://dantri.com.vn/thoi-su/canh-sat-xac-dinh-duoc-tai-xe-lai-xe-tai-vuot-au-o-lam-dong-20261210115108284.htm",
+        "source": "Dân Trí",
+        "published_at": "2026-12-10T12:33:54+07:00",
+        "published_display": "12:33"
       }
     ],
     "Kinh tế": [
       {
-        "title": "Tân Sơn Nhất và Nội Bài lọt bảng xếp hạng sân bay tốt nhất thế giới",
-        "summary": "Trong bảng xếp hạng các sân bay tốt nhất thế giới năm 2027 do Tạp chí TIME (Mỹ) phối hợp với công ty dữ liệu Statista công bố, hai cảng hàng không lớn của Việt…",
-        "url": "https://cafef.vn/tan-son-nhat-va-noi-bai-lot-bang-xep-hang-san-bay-tot-nhat-the-gioi-188261210105717367.chn",
+        "title": "Trung Quốc gặp khó với mặt hàng Việt Nam trồng cực kỳ nhiều: Mất giá 2 năm liên tiếp, sản lượng hàng triệu tấn mỗi năm",
+        "summary": "Điều kiện thời tiết bất lợi khiến năng suất bình quân trên mỗi mét vuông giảm khoảng 30%.",
+        "url": "https://cafef.vn/trung-quoc-gap-kho-voi-mat-hang-viet-nam-trong-cuc-ky-nhieu-mat-gia-2-nam-lien-tiep-san-luong-hang-trieu-tan-moi-nam-188261210101702491.chn",
         "source": "CafeF",
-        "published_at": "2026-12-10T11:54:00+07:00",
-        "published_display": "11:54"
+        "published_at": "2026-12-10T13:16:00+07:00",
+        "published_display": "13:16"
       },
       {
-        "title": "Việt Nam có tỉnh sở hữu cả biển xanh lẫn đại ngàn, thu hút hơn 16 triệu lượt khách, vốn đăng ký đầu tư 436.000 tỷ đồng",
-        "summary": "Sau sáp nhập, Gia Lai sở hữu không gian du lịch trải dài từ đại ngàn Tây Nguyên đến vùng biển duyên hải Nam Trung Bộ. Năm 2026, địa phương ước đón hơn 16 triệu…",
-        "url": "https://cafef.vn/viet-nam-co-tinh-so-huu-ca-bien-xanh-lan-dai-ngan-thu-hut-hon-16-trieu-luot-khach-von-dang-ky-dau-tu-436000-ty-dong-188261210105230934.chn",
+        "title": "Hoa Sen Group xin ý kiến cổ đông mua lại tối đa 100 triệu cổ phiếu HSG",
+        "summary": "Hoa Sen Group cho biết đây là biện pháp để chủ động bảo vệ lợi ích của cổ đông và nhà đầu tư, cũng như uy tín và giá trị của cổ phiếu HSG.",
+        "url": "https://cafef.vn/hoa-sen-group-xin-y-kien-co-dong-mua-lai-toi-da-100-trieu-co-phieu-hsg-188261210131508008.chn",
         "source": "CafeF",
-        "published_at": "2026-12-10T11:50:00+07:00",
-        "published_display": "11:50"
+        "published_at": "2026-12-10T13:14:00+07:00",
+        "published_display": "13:14"
       },
       {
-        "title": "Từ 13/12, ngân hàng lớn nhất Việt Nam có thể dừng giao dịch trên ứng dụng điện thoại với các khách hàng sau",
-        "summary": "BIDV vừa đề nghị khách hàng cập nhật ứng dụng BIDV SmartBanking lên phiên bản mới trước ngày 13/12 để nâng cấp bảo mật. Người dùng điện thoại chạy hệ điều hành…",
-        "url": "https://cafef.vn/tu-13-12-ngan-hang-lon-nhat-viet-nam-co-the-dung-giao-dich-tren-ung-dung-dien-thoai-voi-cac-khach-hang-sau-188261210114838783.chn",
-        "source": "CafeF",
-        "published_at": "2026-12-10T11:48:00+07:00",
-        "published_display": "11:48"
-      },
-      {
-        "title": "Từ 1/7/2027, người có đất bỏ hoang cần đặc biệt lưu ý: Đất không đưa vào sử dụng liên tục có thể phải chịu thuế suất 0,2%",
-        "summary": "Từ ngày 1/7/2027, đất bỏ hoang thuộc diện chịu thuế sử dụng đất phi nông nghiệp sẽ áp dụng thuế suất 0,2%, không áp dụng hạn mức. Quy định mới hướng đến những…",
-        "url": "https://cafef.vn/tu-1-7-2027-nguoi-co-dat-bo-hoang-can-dac-biet-luu-y-dat-khong-dua-vao-su-dung-lien-tuc-co-the-phai-chiu-thue-suat-02-188261210104924954.chn",
-        "source": "CafeF",
-        "published_at": "2026-12-10T11:47:00+07:00",
-        "published_display": "11:47"
-      },
-      {
-        "title": "Viện kiểm sát kêu gọi đối tượng giúp Shark Bình lừa đảo ra đầu thú",
-        "summary": "Viện kiểm sát nhân dân TP Hà Nội đã ra thông báo kêu gọi bị can Vũ Ngọc Sinh ra đầu thú để được hưởng khoan hồng và thực hiện quyền tự bào chữa. Đây là đối…",
-        "url": "https://cafef.vn/vien-kiem-sat-keu-goi-doi-tuong-giup-shark-binh-lua-dao-ra-dau-thu-18826121011171422.chn",
-        "source": "CafeF",
-        "published_at": "2026-12-10T11:40:00+07:00",
-        "published_display": "11:40"
-      },
-      {
-        "title": "Hải Phòng đề xuất bổ sung 6.500 MW nguồn điện vào Quy hoạch điện VIII",
-        "summary": "Trước nhu cầu điện ngày càng tăng phục vụ sản xuất công nghiệp và thu hút đầu tư, Hải Phòng kiến nghị bổ sung 5 dự án nguồn điện nền với tổng công suất 6.500…",
-        "url": "https://thanhnien.vn/hai-phong-de-xuat-bo-sung-6500-mw-nguon-dien-vao-quy-hoach-dien-viii-185261210095751417.htm",
+        "title": "Kỷ lục chưa từng có: TP.HCM dự kiến khởi công 5 tuyến metro trong tháng này",
+        "summary": "Thành ủy TP.HCM yêu cầu hoàn tất điều kiện khởi công các tuyến đường sắt đô thị trong tháng 12, đồng thời tháo gỡ điểm nghẽn, xử lý dự án tồn đọng.",
+        "url": "https://thanhnien.vn/ky-luc-chua-tung-co-tphcm-du-kien-khoi-cong-5-tuyen-metro-trong-thang-nay-185261210121231026.htm",
         "source": "Thanh Niên",
-        "published_at": "2026-12-10T11:29:00+07:00",
-        "published_display": "11:29"
+        "published_at": "2026-12-10T13:13:00+07:00",
+        "published_display": "13:13"
       },
       {
-        "title": "Toàn cảnh lô đất xây dự án Trump Tower tại Hà Nội",
-        "summary": "Dự án Tháp Trump dự kiến được xây dựng tại lô đất ký hiệu QT thuộc Khu Đoàn ngoại giao (phường Xuân Đỉnh, Hà Nội) với diện tích sử dụng đất khoảng 3,4ha, tổng…",
-        "url": "https://www.nguoiduatin.vn/toan-canh-lo-dat-xay-du-an-trump-tower-tai-ha-noi-204261209190505228.htm",
+        "title": "Tất cả người dân có ô tô trên cả nước chú ý quy định phạt tới 1 triệu đồng đã được áp dụng",
+        "summary": "Theo quy định hiện hành, tài xế đỗ xe nơi có biển \"Cấm đỗ xe\" hoặc biển \"Cấm dừng xe và đỗ xe\" có thể bị xử phạt tới 1 triệu đồng.",
+        "url": "https://cafef.vn/tat-ca-nguoi-dan-co-o-to-tren-ca-nuoc-chu-y-quy-dinh-phat-toi-1-trieu-dong-da-duoc-ap-dung-188261209155746821.chn",
+        "source": "CafeF",
+        "published_at": "2026-12-10T13:12:00+07:00",
+        "published_display": "13:12"
+      },
+      {
+        "title": "Đúng sáng nay 10/12, sân bay Gia Lâm ghi nhận 3 máy bay đặc biệt, dài hơn 7 m, cao hơn 2,4 m, mỗi chiếc nặng 0,5 tấn xuất hiện",
+        "summary": "3 chiếc máy bay này có gì mà được đánh giá là đặc biệt?",
+        "url": "https://cafef.vn/dung-sang-nay-10-12-san-bay-gia-lam-ghi-nhan-3-may-bay-dac-biet-dai-hon-7-m-cao-hon-24-m-moi-chiec-nang-05-tan-xuat-hien-188261210130920763.chn",
+        "source": "CafeF",
+        "published_at": "2026-12-10T13:08:00+07:00",
+        "published_display": "13:08"
+      },
+      {
+        "title": "Tổng Giám đốc HOSE: Nhà đầu tư tổ chức tìm kiếm bằng chứng định lượng",
+        "summary": "Ngay trong phiên giao dịch đầu tiên tập trung về HOSE ngày 28/12/2026, chỉ số VN-Index sẽ phản ánh ngay lập tức các cổ phiếu chuyển từ HNX sang (trong khi các…",
+        "url": "https://cafef.vn/tong-giam-doc-hose-nha-dau-tu-to-chuc-tim-kiem-bang-chung-dinh-luong-188261210130708083.chn",
+        "source": "CafeF",
+        "published_at": "2026-12-10T13:07:00+07:00",
+        "published_display": "13:07"
+      },
+      {
+        "title": "Cổ phiếu HSL bất ngờ tím trần sau 14 phiên nằm sàn",
+        "summary": "Cổ phiếu HSL của Helios tím trần sáng 10/12/2026 sau 14 phiên nằm sàn liên tiếp, khép lại chuỗi giảm sâu từ vùng 7.700 đồng giữa bối cảnh doanh thu 9 tháng…",
+        "url": "https://www.nguoiduatin.vn/co-phieu-hsl-bat-ngo-tim-tran-sau-14-phien-nam-san-204261210122757154.htm",
         "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T11:18:00+07:00",
-        "published_display": "11:18"
+        "published_at": "2026-12-10T12:57:00+07:00",
+        "published_display": "12:57"
       },
       {
-        "title": "Gỗ Trường Thành bất ngờ hủy đại hội đồng cổ đông bất thường",
-        "summary": "Gỗ Trường Thành vừa hủy ngày đăng ký cuối cùng để cổ đông tham dự đại hội bất thường năm 2026, trong bối cảnh doanh nghiệp đang đối mặt với khoản lỗ lũy kế hơn…",
-        "url": "https://www.nguoiduatin.vn/go-truong-thanh-bat-ngo-huy-dai-hoi-dong-co-dong-bat-thuong-204261210110346646.htm",
-        "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T11:17:00+07:00",
-        "published_display": "11:17"
+        "title": "Ngân hàng thứ ba giảm lãi suất trong hai tuần",
+        "summary": "Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.",
+        "url": "https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html",
+        "source": "VnExpress",
+        "published_at": "2026-12-10T12:40:03+07:00",
+        "published_display": "12:40"
       },
       {
-        "title": "VASEP kiến nghị loạt giải pháp cho ngành thủy sản trước sức ép thuế quan từ Hoa Kỳ",
-        "summary": "Trước đề xuất áp thuế nhập khẩu lên tới 35% của Hoa Kỳ, VASEP kiến nghị Chính phủ triển khai đồng bộ 7 nhóm giải pháp nhằm bảo vệ thị trường xuất khẩu, giảm…",
-        "url": "https://www.nguoiduatin.vn/vasep-kien-nghi-loat-giai-phap-cho-nganh-thuy-san-truoc-suc-ep-thue-quan-tu-hoa-ky-20426121010365121.htm",
-        "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T11:16:00+07:00",
-        "published_display": "11:16"
-      },
-      {
-        "title": "HDBank 8 năm liên tiếp vào Top 100 Doanh nghiệp phát triển bền vững",
-        "summary": "Lần thứ 8 liên tiếp góp mặt trong Top 100 Doanh nghiệp phát triển bền vững Việt Nam (CSI 100), HDBank tiếp tục khẳng định định hướng gắn tăng trưởng kinh doanh…",
-        "url": "https://vietnamnet.vn/hdbank-8-nam-lien-tiep-vao-top-100-doanh-nghiep-phat-trien-ben-vung-2583747.html",
+        "title": "Chuyển nhịp phát triển cho hàng đặc sản OCOP",
+        "summary": "Sau Festival OCOP Việt Nam 2026, bài toán không còn là bán được bao nhiêu trong bốn ngày hội chợ mà là giữ nguồn cung ổn định khi vào kênh phân phối lớn.",
+        "url": "https://vietnamnet.vn/chuyen-nhip-phat-trien-cho-hang-dac-san-ocop-2583229.html",
         "source": "Vietnamnet",
-        "published_at": "2026-12-10T11:09:50+07:00",
-        "published_display": "11:09"
+        "published_at": "2026-12-10T12:39:55+07:00",
+        "published_display": "12:39"
       },
       {
-        "title": "Ngăn ngừa tiêu cực trong bố trí hoán đổi vị trí đất cây xanh",
-        "summary": "Trong văn bản gửi đến Bí thư Thành ủy TP.HCM, Chủ tịch UBND TP.HCM, Viện Kinh tế Tài nguyên và Môi trường kiến nghị chỉ đạo thực hiện điều chỉnh quy hoạch phân…",
-        "url": "https://thanhnien.vn/ngan-ngua-tieu-cuc-trong-bo-tri-hoan-doi-vi-tri-dat-cay-xanh-185261210101732162.htm",
-        "source": "Thanh Niên",
-        "published_at": "2026-12-10T11:03:00+07:00",
-        "published_display": "11:03"
+        "title": "Fed tăng lãi suất nhưng chứng khoán Việt Nam có thể khởi sắc trong năm 2027?",
+        "summary": "Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4-4,25% như dự báo. Lãi suất năm 2027 dự báo cao hơn kỳ vọng của thị trường. Tuy nhiên, các chuyên gia cho rằng…",
+        "url": "https://tuoitre.vn/fed-tang-lai-suat-nhung-chung-khoan-viet-nam-co-the-khoi-sac-trong-nam-2027-10026121011165343.htm",
+        "source": "Tuổi Trẻ",
+        "published_at": "2026-12-10T12:39:00+07:00",
+        "published_display": "12:39"
       },
       {
-        "title": "Siêu El Nino đang trở thành sự kiện mạnh nhất lịch sử như thế nào?",
-        "summary": "Siêu El Nino hiện rất mạnh và tiếp tục gia tăng cường độ, được cho sẽ trở thành sự kiện mạnh nhất lịch sử (từng ghi nhận từ năm 1950). Vậy, so với quá khứ,…",
-        "url": "https://thanhnien.vn/sieu-el-nino-dang-tro-thanh-su-kien-manh-nhat-lich-su-nhu-the-nao-185261210100856105.htm",
-        "source": "Thanh Niên",
-        "published_at": "2026-12-10T11:01:00+07:00",
-        "published_display": "11:01"
+        "title": "Vì sao Fed tiếp tục tăng lãi suất?",
+        "summary": "Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.",
+        "url": "https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm",
+        "source": "Tuổi Trẻ",
+        "published_at": "2026-12-10T12:18:00+07:00",
+        "published_display": "12:18"
+      },
+      {
+        "title": "Hộ dân ở Quảng Ngãi lắp điện mặt trời từ năm 2027 được hỗ trợ đến 4 triệu đồng",
+        "summary": "Từ năm 2027, hộ gia đình ở Quảng Ngãi lắp điện mặt trời mái nhà công suất từ 4kWp trở lên được hỗ trợ 2 triệu đồng. Nếu lắp đồng bộ hệ thống lưu trữ điện dung…",
+        "url": "https://tuoitre.vn/ho-dan-o-quang-ngai-lap-dien-mat-troi-tu-nam-2027-duoc-ho-tro-den-4-trieu-dong-100261210110336029.htm",
+        "source": "Tuổi Trẻ",
+        "published_at": "2026-12-10T12:17:00+07:00",
+        "published_display": "12:17"
       }
     ],
     "Pháp luật": [
+      {
+        "title": "Mâu thuẫn trên mạng, 3 nữ sinh mua đao tuyên chiến để 'rửa sạch danh dự'",
+        "summary": "Do mâu thuẫn với một nhóm thanh thiếu niên khác, 3 nữ sinh ở Hà Tĩnh đã tìm mua đao rồi chụp ảnh đăng lên mạng xã hội kèm theo những lời lẽ thách thức, đe dọa…",
+        "url": "https://tienphong.vn/mau-thuan-tren-mang-3-nu-sinh-mua-dao-tuyen-chien-de-rua-sach-danh-du-post1901763.tpo",
+        "source": "Tiền Phong",
+        "published_at": "2026-12-10T12:13:04+07:00",
+        "published_display": "12:13"
+      },
+      {
+        "title": "'Shark Thủy tốt nghiệp 12/12, không thể có toàn bộ ý tưởng về dòng tiền lắt léo đến như thế'",
+        "summary": "\"Ông Thủy tốt nghiệp 12/12, không thể có toàn bộ ý tưởng về dòng tiền lắt léo đến như thế\", bị cáo Vũ Thị Thu Hiền - thuộc cấp của Shark Thủy nói đại ý như vậy…",
+        "url": "https://tienphong.vn/shark-thuy-tot-nghiep-1212-khong-the-co-toan-bo-y-tuong-ve-dong-tien-lat-leo-den-nhu-the-post1901803.tpo",
+        "source": "Tiền Phong",
+        "published_at": "2026-12-10T12:10:22+07:00",
+        "published_display": "12:10"
+      },
+      {
+        "title": "Xét xử Shark Thủy: Một bị cáo đề nghị truy tìm ‘người bí ẩn’ thực sự hưởng lợi",
+        "summary": "Một bị cáo bất ngờ đặt ra nghi vấn về việc một mình Shark Thủy liệu có thể xây dựng, điều hành toàn bộ hệ thống tài chính phức tạp của Egroup không. Bị cáo này…",
+        "url": "https://vietnamnet.vn/xet-xu-shark-thuy-mot-bi-cao-de-nghi-truy-tim-nguoi-bi-an-thuc-su-huong-loi-2583802.html",
+        "source": "Vietnamnet",
+        "published_at": "2026-12-10T12:08:13+07:00",
+        "published_display": "12:08"
+      },
+      {
+        "title": "Vì sao 510 nhân viên giúp Shark Thủy huy động hàng nghìn tỷ không bị xử lý?",
+        "summary": "(Dân trí) - Trước ý kiến cho rằng có dấu hiệu bỏ lọt tội phạm khi không xử lý hình sự 510 nhân viên từng giúp Shark Thủy huy động hàng nghìn tỷ đồng, đại diện…",
+        "url": "https://dantri.com.vn/phap-luat/vi-sao-510-nhan-vien-giup-shark-thuy-huy-dong-hang-nghin-ty-khong-bi-xu-ly-20261210113125446.htm",
+        "source": "Dân Trí",
+        "published_at": "2026-12-10T12:03:59+07:00",
+        "published_display": "12:03"
+      },
+      {
+        "title": "Shark Thủy xin ngân hàng giảm lãi cho các bị hại để chuộc lại nhà",
+        "summary": "Shark Thủy xin lỗi các ngân hàng vì đã \"gây phiền phức\" khi lấy nhà của nhiều bị hại đi thế chấp vay tiền; đồng thời xin giảm lãi, tạo cơ hội để họ chuộc lại…",
+        "url": "https://vnexpress.net/shark-thuy-xin-ngan-hang-giam-lai-cho-cac-bi-hai-de-chuoc-lai-nha-5154564.html",
+        "source": "VnExpress",
+        "published_at": "2026-12-10T11:54:02+07:00",
+        "published_display": "11:54"
+      },
+      {
+        "title": "Lấy trộm giấy tờ, làm giả di chúc để chiếm gia sản giàu có của nạn nhân",
+        "summary": "Matthew Barnes và bạn gái Magnolia Farmer trộm giấy tờ tùy thân làm giả di chúc, dựng chuyện có quan hệ tình cảm bí mật với người đã chết để chiếm khối tài sản…",
+        "url": "https://vnexpress.net/lay-trom-giay-to-lam-gia-di-chuc-de-chiem-gia-san-giau-co-cua-nan-nhan-5154553.html",
+        "source": "VnExpress",
+        "published_at": "2026-12-10T11:53:32+07:00",
+        "published_display": "11:53"
+      },
+      {
+        "title": "Nhận gần 32 tỷ đồng từ Shark Thủy, nữ bị cáo khai chỉ là \"phí dịch vụ\"",
+        "summary": "(Dân trí) - Bị cáo Tống Thị Kim Liên nhận gần 32 tỷ đồng từ Shark Thủy để giúp Egroup tạo doanh thu khống. Hơn 20 tỷ đồng trong số này được lấy làm căn cứ để…",
+        "url": "https://dantri.com.vn/phap-luat/nhan-gan-32-ty-dong-tu-shark-thuy-nu-bi-cao-khai-chi-la-phi-dich-vu-20261210111323687.htm",
+        "source": "Dân Trí",
+        "published_at": "2026-12-10T11:49:00+07:00",
+        "published_display": "11:49"
+      },
       {
         "title": "Viện kiểm sát kêu gọi đối tượng giúp Shark Bình lừa đảo ra đầu thú",
         "summary": "Viện kiểm sát nhân dân TP Hà Nội ra thông báo kêu gọi bị can Vũ Ngọc Sinh ra đầu thú để được hưởng khoan hồng và thực hiện quyền tự bào chữa. Đây là đối tượng…",
@@ -215,14 +279,6 @@
         "source": "Zing News",
         "published_at": "2026-12-10T11:20:18+07:00",
         "published_display": "11:20"
-      },
-      {
-        "title": "Bộ Công an phục hồi điều tra đối với bị can bị truy nã Nguyễn Thị Hồng Nga",
-        "summary": "Cơ quan An ninh điều tra Bộ Công an yêu cầu bị can Nguyễn Thị Hồng Nga ra đầu thú để phục vụ công tác điều tra và được hưởng chính sách khoan hồng của pháp…",
-        "url": "https://www.nguoiduatin.vn/bo-cong-an-phuc-hoi-dieu-tra-doi-voi-bi-can-bi-truy-na-nguyen-thi-hong-nga-204261210104856675.htm",
-        "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T10:58:00+07:00",
-        "published_display": "10:58"
       },
       {
         "title": "Bắt giữ đối tượng cạo sửa vé số để lừa đảo",
@@ -255,57 +311,65 @@
         "source": "Dân Trí",
         "published_at": "2026-12-10T10:25:16+07:00",
         "published_display": "10:25"
-      },
-      {
-        "title": "Xử phạt người đàn ông đăng bài xúc phạm cá nhân lên mạng xã hội",
-        "summary": "Tại buổi làm việc, ông H.A.L. thừa nhận không có tài liệu, chứng cứ chứng minh tính xác thực của những nội dung đã đăng tải trên không gian mạng, đồng thời…",
-        "url": "https://www.nguoiduatin.vn/xu-phat-nguoi-dan-ong-dang-bai-xuc-pham-ca-nhan-len-mang-xa-hoi-20426121010243959.htm",
-        "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T10:25:00+07:00",
-        "published_display": "10:25"
-      },
-      {
-        "title": "Phú Thọ: Vác dao, gậy sắt 'hỗn chiến' trước cổng trường, 7 học sinh bị khởi tố",
-        "summary": "Chỉ vì mâu thuẫn cá nhân, nhóm 12 học sinh tại Phú Thọ đã mang theo dao, gậy sắt và bình xịt hơi cay hẹn đánh nhau ngay trước cổng trường THPT Phong Châu. Cơ…",
-        "url": "https://tienphong.vn/phu-tho-vac-dao-gay-sat-hon-chien-truoc-cong-truong-7-hoc-sinh-bi-khoi-to-post1901749.tpo",
-        "source": "Tiền Phong",
-        "published_at": "2026-12-10T10:13:21+07:00",
-        "published_display": "10:13"
-      },
-      {
-        "title": "Bộ đội Biên phòng TP.HCM thực hiện 10 chuyên án, bắt 78 đối tượng",
-        "summary": "Trong năm 2026, Bộ đội Biên phòng TP.HCM đã thực hiện thành công 10 chuyên án, bắt giữ 78 đối tượng, phát hiện, xử lý 360 vụ với 450 đối tượng và 13 tổ chức có…",
-        "url": "https://lifestyle.zingnews.vn/bo-doi-bien-phong-tphcm-thuc-hien-10-chuyen-an-bat-78-doi-tuong-post1701858.html",
-        "source": "Zing News",
-        "published_at": "2026-12-10T09:47:49+07:00",
-        "published_display": "09:47"
-      },
-      {
-        "title": "Viện kiểm sát lý giải việc nữ giám đốc ở TP.HCM nhận 32 tỉ từ Shark Thủy, nhưng chỉ bị truy tố nhận hối lộ 20,4 tỉ?",
-        "summary": "Luật sư cho rằng khoản tiền nữ Giám đốc Tống Thị Kim Liên nhận từ Shark Thủy xuất phát từ thỏa thuận thương mại, không phải tiền hối lộ. Đối đáp tại tòa, viện…",
-        "url": "https://tuoitre.vn/vien-kiem-sat-ly-giai-viec-nu-giam-doc-o-tphcm-nhan-32-ti-tu-shark-thuy-nhung-chi-bi-truy-to-nhan-hoi-lo-204-ti-100261210092933769.htm",
-        "source": "Tuổi Trẻ",
-        "published_at": "2026-12-10T09:46:00+07:00",
-        "published_display": "09:46"
-      },
-      {
-        "title": "Chiêu cạo sửa dãy số 465718 thành 465018 để đổi vé trúng thưởng vừa bị lật tẩy ở Cần Thơ",
-        "summary": "Chỉ thay đổi một chữ số trên vé số không trúng thưởng, người đàn ông đã qua mặt đại lý để nhận 10 triệu đồng. Tuy nhiên, chiêu gian lận nhanh chóng bị lật tẩy.",
-        "url": "https://tuoitre.vn/chieu-cao-sua-day-so-465718-thanh-465018-de-doi-ve-trung-thuong-vua-bi-lat-tay-o-can-tho-100261210091728313.htm",
-        "source": "Tuổi Trẻ",
-        "published_at": "2026-12-10T09:37:00+07:00",
-        "published_display": "09:37"
-      },
-      {
-        "title": "Ba nữ sinh mua đao, đăng ảnh tuyên chiến để \"rửa sạch danh dự\"",
-        "summary": "(Dân trí) - Do mâu thuẫn với một nhóm khác, 3 nữ sinh ở Hà Tĩnh tìm mua đao, đăng ảnh lên mạng xã hội kèm lời lẽ thách thức. Công an đã kịp thời phát hiện,…",
-        "url": "https://dantri.com.vn/phap-luat/ba-nu-sinh-mua-dao-dang-anh-tuyen-chien-de-rua-sach-danh-du-20261210090501495.htm",
-        "source": "Dân Trí",
-        "published_at": "2026-12-10T09:16:44+07:00",
-        "published_display": "09:16"
       }
     ],
     "Thể thao": [
+      {
+        "title": "Nhận định Central Coast Mariners vs Brisbane Roar: Thử thách từ các pha chuyển trạng thái, 13h00 ngày 12/12/2026",
+        "summary": "(Nhận định, dự đoán) – Central Coast Mariners đang gặp khó khăn trong việc bảo vệ khung thành, trong khi Brisbane Roar có cơ hội khai thác các pha mất bóng của…",
+        "url": "https://thethao247.vn/395-nhan-dinh-central-coast-mariners-vs-brisbane-roar-thu-thach-tu-cac-pha-chuyen-trang-thai-13h00-ngay-12-12-2026-c288-d450185.html",
+        "source": "Thể Thao 247",
+        "published_at": "2026-12-10T13:00:00+07:00",
+        "published_display": "13:00"
+      },
+      {
+        "title": "Nữ VĐV pickleball: \"Việc cố ham bóng là nguy cơ dẫn đến tai nạn gãy chân\"",
+        "summary": "(Dân trí) - Sự việc một vận động viên (VĐV) phong trào ở Hải Phòng bị gãy chân khi chơi pickleball một lần nữa gióng lên hồi chuông cảnh báo về nguy cơ chấn…",
+        "url": "https://dantri.com.vn/the-thao/nu-vdv-pickleball-viec-co-ham-bong-la-nguy-co-dan-den-tai-nan-gay-chan-20261210122519380.htm",
+        "source": "Dân Trí",
+        "published_at": "2026-12-10T12:59:31+07:00",
+        "published_display": "12:59"
+      },
+      {
+        "title": "U23 Việt Nam liên tiếp chinh phục 3 giải đấu trước thềm Olympic 2028",
+        "summary": "U23 Việt Nam hướng đến ba giải đấu quan trọng trong năm 2027, tạo bước đệm cho mục tiêu Olympic 2028.",
+        "url": "https://thethao247.vn/191838-u23-viet-nam-lien-tiep-chinh-phuc-3-giai-dau-truoc-them-olympic-2028-c1-d450398.html",
+        "source": "Thể Thao 247",
+        "published_at": "2026-12-10T12:45:00+07:00",
+        "published_display": "12:45"
+      },
+      {
+        "title": "Á hậu Huyền My, Trung Ruồi lan toả tinh thần tập luyện thể thao",
+        "summary": "Giải Pickleball có sự góp mặt của Á hậu Huyền My, Trung Ruồi, Chí Nhân, Phạm Lịch, Chung Tũn, MC Bạch Lan Phương cùng nhiều nghệ sĩ, KOL, KOC và khách mời.",
+        "url": "https://vietnamnet.vn/a-hau-huyen-my-trung-ruoi-lan-toa-tinh-than-tap-luyen-the-thao-2583816.html",
+        "source": "Vietnamnet",
+        "published_at": "2026-12-10T12:39:08+07:00",
+        "published_display": "12:39"
+      },
+      {
+        "title": "Giá vàng hôm nay trưa 10/12: Vàng nhẫn PNJ tăng 1 triệu đồng",
+        "summary": "/lượng ở cả hai chiều so với sáng, lên mức 129–134 triệu đồng/lượng. Vàng miếng SJC giữ giá…",
+        "url": "https://thethao247.vn/395-gia-vang-hom-nay-trua-10-12-vang-nhan-pnj-tang-1-trieu-dong-c123-d450423.html",
+        "source": "Thể Thao 247",
+        "published_at": "2026-12-10T12:34:01+07:00",
+        "published_display": "12:34"
+      },
+      {
+        "title": "Bỏ qua Mbappe, HLV Mourinho chỉ thẳng siêu sao hoàn hảo của Real Madrid",
+        "summary": "Sau chiến thắng thuyết phục trước Arsenal, Jose Mourinho bất ngờ chỉ ra phẩm chất khiến Jude Bellingham trở nên đặc biệt. Không chỉ đánh giá cao tài năng, HLV…",
+        "url": "https://thethao247.vn/190556-bo-qua-mbappe-hlv-mourinho-chi-thang-sieu-sao-hoan-hao-cua-real-madrid-c2-d450407.html",
+        "source": "Thể Thao 247",
+        "published_at": "2026-12-10T12:13:52+07:00",
+        "published_display": "12:13"
+      },
+      {
+        "title": "Chủ tịch CLB Thái Lan cầm loa xúc phạm trọng tài, bị chính đội nhà kỷ luật nặng",
+        "summary": "Một sự việc hy hữu vừa xảy ra ở bóng đá Thái Lan khi Chủ tịch Bangkok FC, ông Pornthat Amatavivatt công khai chỉ trích trọng tài bằng những lời lẽ nặng nề sau…",
+        "url": "https://thanhnien.vn/chu-tich-clb-thai-lan-cam-loa-xuc-pham-trong-tai-bi-chinh-doi-nha-ky-luat-185261210115853908.htm",
+        "source": "Thanh Niên",
+        "published_at": "2026-12-10T12:06:00+07:00",
+        "published_display": "12:06"
+      },
       {
         "title": "Nhận định Shimizu vs Vissel Kobe: Giữ cự ly để chống sức ép, 12h00 ngày 12/12/2026",
         "summary": "(Nhận định, dự đoán) – Shimizu S-Pulse đứng trước thử thách lớn khi tiếp đón Vissel Kobe, đối thủ đang có đà thắng và sở hữu nhiều lựa chọn khai thác khoảng…",
@@ -315,20 +379,12 @@
         "published_display": "12:00"
       },
       {
-        "title": "Hyundai tung ưu đãi lớn nhất năm tại Việt Nam, nhiều mẫu xe được hỗ trợ tới hàng trăm triệu đồng",
-        "summary": "Trong tháng 12/2026, Hyundai triển khai chương trình kích cầu trên toàn quốc với mức ưu đãi cao nhất 220 triệu đồng dành cho Santa Fe, đồng thời hỗ trợ khách…",
-        "url": "https://thethao247.vn/419-hyundai-tung-uu-dai-lon-nhat-nam-tai-viet-nam-nhieu-mau-xe-duoc-ho-tro-toi-hang-tram-trieu-dong-c191-d450391.html",
-        "source": "Thể Thao 247",
-        "published_at": "2026-12-10T11:42:00+07:00",
-        "published_display": "11:42"
-      },
-      {
-        "title": "Mbappe: 'Nếu tôi nhận được Quả bóng Vàng thì cũng xứng đáng'",
-        "summary": "Kylian Mbappe gây chú ý khi thừa nhận Harry Kane hoàn toàn xứng đáng giành Quả bóng vàng 2026. Sau chiến thắng 4-2 của Real Madrid trước Arsenal tại Champions…",
-        "url": "https://thethao247.vn/493-mbappe-neu-toi-nhan-duoc-qua-bong-vang-thi-cung-xung-dang-c2-d450389.html",
-        "source": "Thể Thao 247",
-        "published_at": "2026-12-10T11:22:45+07:00",
-        "published_display": "11:22"
+        "title": "Dẫn trước Gukesh 7-5 sau ván 12, Sindarov tiến sát ngôi vua cờ thế giới",
+        "summary": "Cầm quân Đen ở ván 12 ngày 8/12, kỳ thủ thách đấu người Uzbekistan Javokhir Sindarov tung đòn thí Hậu ngoạn mục ở nước thứ 33 quyết định, buộc nhà vô địch Ấn…",
+        "url": "https://tienphong.vn/dan-truoc-gukesh-7-5-sau-van-12-sindarov-tien-sat-ngoi-vua-co-the-gioi-post1901818.tpo",
+        "source": "Tiền Phong",
+        "published_at": "2026-12-10T11:48:27+07:00",
+        "published_display": "11:48"
       },
       {
         "title": "SeAPremium Golf Master 2026: Dấu ấn bản lĩnh và tư duy chiến thuật tại Canyon Course",
@@ -337,14 +393,6 @@
         "source": "Tiền Phong",
         "published_at": "2026-12-10T11:21:34+07:00",
         "published_display": "11:21"
-      },
-      {
-        "title": "Không phải Van Dijk, Messi chỉ thẳng 'quái vật' khó chịu nhất sự nghiệp",
-        "summary": "Lionel Messi từng thừa nhận Sergio Ramos là đối thủ khiến anh khó chịu nhất trong sự nghiệp, đặc biệt trong những trận El Clasico nảy lửa giữa Barcelona và…",
-        "url": "https://thethao247.vn/426-khong-phai-van-dijk-messi-chi-thang-quai-vat-kho-chiu-nhat-su-nghiep-c2-d450390.html",
-        "source": "Thể Thao 247",
-        "published_at": "2026-12-10T11:20:00+07:00",
-        "published_display": "11:20"
       },
       {
         "title": "Nguyễn Văn Hòa và tấm huy chương Đại hội danh giá ở tuổi 15",
@@ -361,53 +409,37 @@
         "source": "Tiền Phong",
         "published_at": "2026-12-10T11:15:34+07:00",
         "published_display": "11:15"
-      },
-      {
-        "title": "Lê Quang Liêm được bổ nhiệm vào vị trí đặc biệt cấp thế giới",
-        "summary": "Đại kiện tướng Lê Quang Liêm vừa được bổ nhiệm làm thành viên một ủy ban chuyên môn của FIDE, đồng thời trở thành đại diện duy nhất của khu vực Đông Nam Á…",
-        "url": "https://thethao247.vn/395-le-quang-liem-duoc-bo-nhiem-vao-vi-tri-dac-biet-cap-the-gioi-c5-d450387.html",
-        "source": "Thể Thao 247",
-        "published_at": "2026-12-10T11:08:00+07:00",
-        "published_display": "11:08"
-      },
-      {
-        "title": "Những ca chấn thương gây ám ảnh khi chơi pickleball trên thế giới",
-        "summary": "(Dân trí) - Cùng điểm qua những ca chấn thương nghiêm trọng khi chơi pickleball trên thế giới,",
-        "url": "https://dantri.com.vn/the-thao/nhung-ca-chan-thuong-gay-am-anh-khi-choi-pickleball-tren-the-gioi-20261210110148617.htm",
-        "source": "Dân Trí",
-        "published_at": "2026-12-10T11:04:40+07:00",
-        "published_display": "11:04"
-      },
-      {
-        "title": "Những cây trường sinh của thể thao Việt Nam",
-        "summary": "Thời gian có thể lấy đi tuổi tác nhưng không thể ngăn cản Phạm Văn Mách, Hoàng Xuân Vinh, Trần Quyết Chiến hay Lê Văn Công... ra sàn đấu và giành vinh quang…",
-        "url": "https://vnexpress.net/nhung-cay-truong-sinh-cua-the-thao-viet-nam-5153811.html",
-        "source": "VnExpress",
-        "published_at": "2026-12-10T11:02:51+07:00",
-        "published_display": "11:02"
-      },
-      {
-        "title": "Real Madrid toàn thắng khi Vinicius không đá chính",
-        "summary": "Real Madrid thắng cả 7 trận không có Vinicius Junior trong đội hình xuất phát mùa này, trong khi mọi lần mất điểm tại La Liga đều diễn ra khi tiền đạo người…",
-        "url": "https://znews.vn/real-madrid-toan-thang-khi-vinicius-khong-da-chinh-post1702391.html",
-        "source": "Zing News",
-        "published_at": "2026-12-10T10:59:26+07:00",
-        "published_display": "10:59"
-      },
-      {
-        "title": "Đoàn CAND thống trị môn pickleball tại Đại hội Thể thao toàn quốc 2026",
-        "summary": "(Dân trí) - Đoàn Công an nhân dân (CAND) xuất sắc đứng đầu toàn đoàn môn pickleball tại Đại hội Thể thao toàn quốc 2026 với tổng cộng 4 HCV, 2 HCB và 2 HCĐ.",
-        "url": "https://dantri.com.vn/the-thao/doan-cand-thong-tri-mon-pickleball-tai-dai-hoi-the-thao-toan-quoc-2026-20261210104320227.htm",
-        "source": "Dân Trí",
-        "published_at": "2026-12-10T10:52:00+07:00",
-        "published_display": "10:52"
       }
     ],
     "Giải trí": [
       {
-        "title": "Người đẹp bị chấm điểm 1 phần thi giấu mặt",
+        "title": "Hoàng Bách và Thanh Thảo sau 20 năm kết hôn",
+        "summary": "Ca sĩ Hoàng Bách và cựu người mẫu Thanh Thảo kết hôn cách đây 20 năm. Hiện tại, họ có cuộc sống hạnh phúc bên 3 con.",
+        "url": "https://znews.vn/hoang-bach-va-thanh-thao-sau-20-nam-ket-hon-post1702443.html",
+        "source": "Zing News",
+        "published_at": "2026-12-10T12:07:51+07:00",
+        "published_display": "12:07"
+      },
+      {
+        "title": "Lam Trường sang Mỹ đón cột mốc 12 năm ngày cưới cùng vợ kém 17 tuổi",
+        "summary": "Ca sĩ Lam Trường vừa từ Việt Nam sang Mỹ sum họp, cùng vợ kém 17 tuổi Yến Phương tổ chức bữa tiệc ấm cúng mừng cột mốc 12 năm ngày cưới bên hai con nhỏ.",
+        "url": "https://tuoitre.vn/lam-truong-sang-my-don-cot-moc-12-nam-ngay-cuoi-cung-vo-kem-17-tuoi-100261210093834899.htm",
+        "source": "Tuổi Trẻ",
+        "published_at": "2026-12-10T11:43:00+07:00",
+        "published_display": "11:43"
+      },
+      {
+        "title": "'Sao Chọn' nhận đề cử giải thưởng Ngôi Sao Xanh",
+        "summary": "Sao Chọn, show ẩm thực thuộc Vietnam iContent 2026, là một trong bảy đề cử \"Chương trình giải trí được yêu thích nhất\" tại Ngôi Sao Xanh.",
+        "url": "https://vnexpress.net/sao-chon-nhan-de-cu-giai-thuong-ngoi-sao-xanh-5154546.html",
+        "source": "VnExpress",
+        "published_at": "2026-12-10T11:35:18+07:00",
+        "published_display": "11:35"
+      },
+      {
+        "title": "Thiên Hương bị chấm điểm 1 phần thi giấu mặt",
         "summary": "Trong phần thi No Face của Miss Grand International All Stars mùa 2, dàn thí sinh mặc đồ nude, trùm đầu bằng lớp mũ vải tạo nên diện mạo có phần kỳ quặc.",
-        "url": "https://znews.vn/nguoi-dep-bi-cham-diem-1-phan-thi-giau-mat-post1702421.html",
+        "url": "https://znews.vn/thien-huong-bi-cham-diem-1-phan-thi-giau-mat-post1702421.html",
         "source": "Zing News",
         "published_at": "2026-12-10T11:26:29+07:00",
         "published_display": "11:26"
@@ -419,14 +451,6 @@
         "source": "Zing News",
         "published_at": "2026-12-10T11:16:30+07:00",
         "published_display": "11:16"
-      },
-      {
-        "title": "Ngày mai diễn ra Ngày hội sáng tạo nội dung số Việt Nam 2026",
-        "summary": "Sau gần ba tháng khởi động, Vietnam iContent 2026 sẽ khép lại với chuỗi sự kiện kéo dài từ sáng đến tối 11/12 tại nhà thi đấu Quân khu 7, TP HCM, mở cửa miễn…",
-        "url": "https://vnexpress.net/ngay-mai-dien-ra-ngay-hoi-sang-tao-noi-dung-so-viet-nam-2026-5154109.html",
-        "source": "VnExpress",
-        "published_at": "2026-12-10T11:11:25+07:00",
-        "published_display": "11:11"
       },
       {
         "title": "'Váy báo thù' của Công nương Diana đạt 7,2 triệu USD",
@@ -483,25 +507,17 @@
         "source": "Vietnamnet",
         "published_at": "2026-12-10T09:54:47+07:00",
         "published_display": "09:54"
-      },
-      {
-        "title": "'Xóm nhỏ' tập 32: Ông Đô quyết giữ bí mật, bà Phẩm bật khóc đề nghị chia tay",
-        "summary": "Trong tập 32 \"Xóm nhỏ\", sự im lặng của ông Đô xoay quanh khoản tiền 100 triệu đồng đưa cho bà Hảo khiến mối quan hệ gia đình rơi vào khủng hoảng.",
-        "url": "https://vietnamnet.vn/xom-nho-tap-32-ong-do-quyet-giu-bi-mat-ba-pham-bat-khoc-de-nghi-chia-tay-2583620.html",
-        "source": "Vietnamnet",
-        "published_at": "2026-12-10T09:41:34+07:00",
-        "published_display": "09:41"
-      },
-      {
-        "title": "Chị Tươi 'Căn nhà không mái che' bất ngờ làm người mẫu",
-        "summary": "Diễn viên Trang Moon - cô Tươi trong 'Căn nhà không mái che' cùng dàn hoa hậu, á hậu và các ca sĩ vừa giành giải tại Sao Mai 2026 trình diễn ra mắt bộ sưu tập…",
-        "url": "https://vietnamnet.vn/dien-vien-tu-oanh-tuoi-can-nha-khong-mai-che-lam-nguoi-mau-cho-cao-minh-tien-2583679.html",
-        "source": "Vietnamnet",
-        "published_at": "2026-12-10T09:40:14+07:00",
-        "published_display": "09:40"
       }
     ],
     "Công nghệ": [
+      {
+        "title": "Musk: SI, robot sẽ giúp con người 'sống tốt hơn tỷ phú ngày nay'",
+        "summary": "Elon Musk cho rằng loài người sẽ có \"thu nhập siêu cao\" nhờ siêu trí tuệ (SI) và robot.",
+        "url": "https://vnexpress.net/musk-si-robot-se-giup-con-nguoi-song-tot-hon-ty-phu-ngay-nay-5154538.html",
+        "source": "VnExpress",
+        "published_at": "2026-12-10T12:00:00+07:00",
+        "published_display": "12:00"
+      },
       {
         "title": "iPhone 17 Pro Max giảm giá tiền triệu vào cuối vòng đời",
         "summary": "(Dân trí) - Bước vào giai đoạn cuối vòng đời, iPhone 17 Pro Max được các đại lý liên tục điều chỉnh giá bán.",
@@ -589,17 +605,33 @@
         "source": "Thanh Niên",
         "published_at": "2026-12-10T10:00:00+07:00",
         "published_display": "10:00"
-      },
-      {
-        "title": "Hãng robot đáng giá 3 tỷ USD nhờ gấp được khăn",
-        "summary": "Dyna Robotics đang tìm cách huy động 300 triệu USD, hướng đến thương mại hóa robot AI thực hiện các công việc đơn giản tại nhà hàng và khách sạn.",
-        "url": "https://znews.vn/hang-robot-dang-gia-3-ty-usd-nho-gap-duoc-khan-post1702318.html",
-        "source": "Zing News",
-        "published_at": "2026-12-10T09:39:45+07:00",
-        "published_display": "09:39"
       }
     ],
     "Đời sống": [
+      {
+        "title": "Ngày mai 11.12, TP.HCM chính thức có phố hạnh phúc Hồ Văn Huê",
+        "summary": "Ngày mai 11.12 phố hạnh phúc Hồ Văn Huê sẽ chính thức ra mắt ở phường Đức Nhuận (TP.HCM), có ý nghĩa thế nào?",
+        "url": "https://thanhnien.vn/ngay-mai-1112-tphcm-chinh-thuc-co-pho-hanh-phuc-ho-van-hue-185261210125925461.htm",
+        "source": "Thanh Niên",
+        "published_at": "2026-12-10T13:14:00+07:00",
+        "published_display": "13:14"
+      },
+      {
+        "title": "Giảm chi phí, bớt nhọc nhằn: Trải nghiệm của những tài xế công nghệ xe điện",
+        "summary": "Vẫn là mỗi ngày lăn bánh cùng những chuyến chở khách, giao hàng, giao đồ ăn quen thuộc, nhưng với nhiều tài xế đang sử dụng xe điện, cảm giác khi trở về nhà…",
+        "url": "https://thanhnien.vn/giam-chi-phi-bot-nhoc-nhan-trai-nghiem-cua-nhung-tai-xe-cong-nghe-xe-dien-185261210131227283.htm",
+        "source": "Thanh Niên",
+        "published_at": "2026-12-10T13:03:00+07:00",
+        "published_display": "13:03"
+      },
+      {
+        "title": "Nhà thờ Tân Định ở TP.HCM có gì mới trước dấu mốc 150 năm tuổi?",
+        "summary": "Hướng đến dấu mốc 150 năm thành lập, nhà thờ Tân Định (TP.HCM) có thêm công trình mới cùng nhiều hoạt động nhìn lại chặng đường hình thành và phát triển.",
+        "url": "https://thanhnien.vn/nha-tho-tan-dinh-o-tphcm-co-gi-moi-truoc-dau-moc-150-nam-tuoi-185261209225043366.htm",
+        "source": "Thanh Niên",
+        "published_at": "2026-12-10T12:37:00+07:00",
+        "published_display": "12:37"
+      },
       {
         "title": "Ngày của Phở 2026: Mở rộng thêm điểm giữ xe, sẵn sàng đón lượng khách lớn",
         "summary": "Trước dự báo lượng khách tham dự Ngày của Phở 2026 tăng cao, ban tổ chức và chính quyền địa phương sẽ phối hợp mở rộng các điểm giữ xe, tăng cường phương án…",
@@ -607,14 +639,6 @@
         "source": "Tuổi Trẻ",
         "published_at": "2026-12-10T11:45:00+07:00",
         "published_display": "11:45"
-      },
-      {
-        "title": "Người phụ nữ nhập viện sau cú ngã trên sân pickleball, chuyên gia đưa ra lưu ý quan trọng",
-        "summary": "Đang chơi pickleball, người phụ nữ bất ngờ gặp sự cố ngã gãy chân. Nạn nhân sau đó được bạn bè đưa vào bệnh viện cấp cứu.",
-        "url": "https://www.nguoiduatin.vn/nguoi-phu-nu-nhap-vien-sau-cu-nga-tren-san-pickleball-chuyen-gia-dua-ra-luu-y-quan-trong-20426121011123056.htm",
-        "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T11:33:00+07:00",
-        "published_display": "11:33"
       },
       {
         "title": "Hai anh em sinh đôi ở Sơn La cưới hai chị em họ, sống cùng một nhà",
@@ -649,30 +673,6 @@
         "published_display": "11:15"
       },
       {
-        "title": "Chuyện ít biết về giải Siêu trí nhớ thế giới: 3 kỷ lục Guinness của Triều Tiên",
-        "summary": "Trước thềm Giải Siêu trí nhớ thế giới khai mạc ngày 11.12 tại TP.HCM, nhìn lại những kỷ lục Guinness và câu chuyện về người từng 8 lần vô địch dù mắc chứng khó…",
-        "url": "https://thanhnien.vn/chuyen-it-biet-ve-giai-sieu-tri-nho-the-gioi-3-ky-luc-guinness-cua-trieu-tien-185261209134307521.htm",
-        "source": "Thanh Niên",
-        "published_at": "2026-12-10T11:00:00+07:00",
-        "published_display": "11:00"
-      },
-      {
-        "title": "Điện thoại bốc cháy trong túi quần người đàn ông sau khi bị ngựa đá",
-        "summary": "Một người đàn ông đã may mắn thoát nạn sau khi chiếc điện thoại trong túi quần bất ngờ bốc cháy, chỉ ít phút sau khi anh bị một con ngựa đá trúng.",
-        "url": "https://www.nguoiduatin.vn/dien-thoai-boc-chay-trong-tui-quan-nguoi-dan-ong-sau-khi-bi-ngua-da-204261210105116972.htm",
-        "source": "Người Đưa Tin",
-        "published_at": "2026-12-10T11:00:00+07:00",
-        "published_display": "11:00"
-      },
-      {
-        "title": "Lịch cúp nước 7 phường ở TP.HCM từ tối nay 10.12",
-        "summary": "Từ tối nay 10.12 đến hết ngày 15.12, 7 phường ở TP.HCM cúp nước để thực hiện công tác bảo dưỡng, bảo trì hệ thống đường ống nước sạch.",
-        "url": "https://thanhnien.vn/lich-cup-nuoc-7-phuong-o-tphcm-tu-toi-nay-1012-185261210095708321.htm",
-        "source": "Thanh Niên",
-        "published_at": "2026-12-10T10:51:00+07:00",
-        "published_display": "10:51"
-      },
-      {
         "title": "Cách bảo quản cơm nguội đúng và thời gian sử dụng an toàn",
         "summary": "Đây là cách bảo quản cơm nguội trong tủ lạnh ngăn vi khuẩn gây ngộ độc và mẹo hâm nóng giúp hạt cơm dẻo mềm như mới nấu.",
         "url": "https://vietnamnet.vn/cach-bao-quan-com-nguoi-dung-va-thoi-gian-su-dung-an-toan-2582924.html",
@@ -695,6 +695,14 @@
         "source": "Zing News",
         "published_at": "2026-12-10T10:04:52+07:00",
         "published_display": "10:04"
+      },
+      {
+        "title": "6 cách bảo quản bánh mì đơn giản, để được lâu tại nhà",
+        "summary": "Sau đây là 6 cách bảo quản bánh mì giòn ngon như mới mua bằng túi giấy, giấy bạc, cần tây và ngăn đá tủ lạnh… cực đơn giản, dễ thực hiện.",
+        "url": "https://vietnamnet.vn/6-cach-bao-quan-banh-mi-don-gian-de-duoc-lau-tai-nha-2583543.html",
+        "source": "Vietnamnet",
+        "published_at": "2026-12-10T09:49:28+07:00",
+        "published_display": "09:49"
       }
     ]
   },
@@ -710,7 +718,7 @@
       "feed": "https://tuoitre.vn/rss/thoi-su.rss",
       "fetched": 40,
       "in_window": 40,
-      "kept": 0,
+      "kept": 3,
       "status": "ok"
     },
     "Thanh Niên | Thời sự": {
@@ -724,14 +732,14 @@
       "feed": "https://dantri.com.vn/rss/thoi-su.rss",
       "fetched": 40,
       "in_window": 40,
-      "kept": 0,
+      "kept": 1,
       "status": "ok"
     },
     "Vietnamnet | Thời sự": {
       "feed": "https://vietnamnet.vn/rss/thoi-su.rss",
       "fetched": 40,
-      "in_window": 31,
-      "kept": 3,
+      "in_window": 30,
+      "kept": 0,
       "status": "ok"
     },
     "VTC News | Thời sự": {
@@ -759,48 +767,48 @@
       "feed": "https://www.nguoiduatin.vn/rss/xa-hoi.rss",
       "fetched": 40,
       "in_window": 16,
-      "kept": 1,
+      "kept": 0,
       "status": "ok"
     },
     "VnExpress | Kinh tế": {
       "feed": "https://vnexpress.net/rss/kinh-doanh.rss",
       "fetched": 40,
-      "in_window": 14,
-      "kept": 0,
+      "in_window": 18,
+      "kept": 1,
       "status": "ok"
     },
     "Tuổi Trẻ | Kinh tế": {
       "feed": "https://tuoitre.vn/rss/kinh-doanh.rss",
       "fetched": 40,
       "in_window": 40,
-      "kept": 0,
+      "kept": 3,
       "status": "ok"
     },
     "Thanh Niên | Kinh tế": {
       "feed": "https://thanhnien.vn/rss/kinh-te.rss",
       "fetched": 40,
       "in_window": 30,
-      "kept": 3,
+      "kept": 1,
       "status": "ok"
     },
     "Dân Trí | Kinh tế": {
       "feed": "https://dantri.com.vn/rss/kinh-doanh.rss",
       "fetched": 40,
-      "in_window": 36,
+      "in_window": 33,
       "kept": 0,
       "status": "ok"
     },
     "Vietnamnet | Kinh tế": {
       "feed": "https://vietnamnet.vn/rss/kinh-doanh.rss",
       "fetched": 40,
-      "in_window": 30,
+      "in_window": 29,
       "kept": 1,
       "status": "ok"
     },
     "CafeF | Kinh tế": {
       "feed": "https://cafef.vn/thi-truong-chung-khoan.rss",
       "fetched": 40,
-      "in_window": 32,
+      "in_window": 34,
       "kept": 5,
       "status": "ok"
     },
@@ -828,22 +836,22 @@
     "Người Đưa Tin | Kinh tế": {
       "feed": "https://www.nguoiduatin.vn/rss/kinh-te.rss",
       "fetched": 40,
-      "in_window": 30,
-      "kept": 3,
+      "in_window": 31,
+      "kept": 1,
       "status": "ok"
     },
     "VnExpress | Pháp luật": {
       "feed": "https://vnexpress.net/rss/phap-luat.rss",
       "fetched": 40,
-      "in_window": 10,
-      "kept": 0,
+      "in_window": 12,
+      "kept": 2,
       "status": "ok"
     },
     "Tuổi Trẻ | Pháp luật": {
       "feed": "https://tuoitre.vn/rss/phap-luat.rss",
       "fetched": 40,
       "in_window": 23,
-      "kept": 3,
+      "kept": 1,
       "status": "ok"
     },
     "Thanh Niên | Pháp luật": {
@@ -856,29 +864,29 @@
     "Dân Trí | Pháp luật": {
       "feed": "https://dantri.com.vn/rss/phap-luat.rss",
       "fetched": 40,
-      "in_window": 14,
-      "kept": 2,
+      "in_window": 15,
+      "kept": 3,
       "status": "ok"
     },
     "Vietnamnet | Pháp luật": {
       "feed": "https://vietnamnet.vn/rss/phap-luat.rss",
       "fetched": 40,
       "in_window": 11,
-      "kept": 1,
+      "kept": 2,
       "status": "ok"
     },
     "Zing News | Pháp luật": {
       "feed": "https://zingnews.vn/rss/phap-luat.rss",
-      "fetched": 28,
-      "in_window": 15,
-      "kept": 3,
+      "fetched": 27,
+      "in_window": 12,
+      "kept": 2,
       "status": "ok"
     },
     "Tiền Phong | Pháp luật": {
       "feed": "https://tienphong.vn/rss/phap-luat.rss",
       "fetched": 40,
-      "in_window": 14,
-      "kept": 1,
+      "in_window": 15,
+      "kept": 2,
       "status": "ok"
     },
     "VTC News | Pháp luật": {
@@ -897,22 +905,22 @@
     },
     "Người Đưa Tin | Pháp luật": {
       "feed": "https://www.nguoiduatin.vn/rss/phap-luat.rss",
-      "fetched": 40,
-      "in_window": 7,
-      "kept": 2,
-      "status": "ok"
+      "fetched": 0,
+      "in_window": 0,
+      "kept": 0,
+      "status": "FAIL: IncompleteRead: IncompleteRead(48088 bytes read)"
     },
     "VnExpress | Thể thao": {
       "feed": "https://vnexpress.net/rss/the-thao.rss",
       "fetched": 40,
-      "in_window": 19,
-      "kept": 1,
+      "in_window": 18,
+      "kept": 0,
       "status": "ok"
     },
     "Tuổi Trẻ | Thể thao": {
       "feed": "https://tuoitre.vn/rss/the-thao.rss",
       "fetched": 40,
-      "in_window": 24,
+      "in_window": 22,
       "kept": 0,
       "status": "ok"
     },
@@ -920,35 +928,35 @@
       "feed": "https://thanhnien.vn/rss/the-thao.rss",
       "fetched": 40,
       "in_window": 22,
-      "kept": 0,
+      "kept": 1,
       "status": "ok"
     },
     "Dân Trí | Thể thao": {
       "feed": "https://dantri.com.vn/rss/the-thao.rss",
       "fetched": 40,
       "in_window": 17,
-      "kept": 2,
+      "kept": 1,
       "status": "ok"
     },
     "Vietnamnet | Thể thao": {
       "feed": "https://vietnamnet.vn/rss/the-thao.rss",
       "fetched": 40,
       "in_window": 20,
-      "kept": 0,
+      "kept": 1,
       "status": "ok"
     },
     "Zing News | Thể thao": {
       "feed": "https://zingnews.vn/rss/the-thao.rss",
       "fetched": 40,
       "in_window": 40,
-      "kept": 1,
+      "kept": 0,
       "status": "ok"
     },
     "Tiền Phong | Thể thao": {
       "feed": "https://tienphong.vn/rss/the-thao.rss",
       "fetched": 40,
-      "in_window": 27,
-      "kept": 3,
+      "in_window": 28,
+      "kept": 4,
       "status": "ok"
     },
     "Người Lao Động | Thể thao": {
@@ -975,15 +983,15 @@
     "VnExpress | Giải trí": {
       "feed": "https://vnexpress.net/rss/giai-tri.rss",
       "fetched": 40,
-      "in_window": 18,
+      "in_window": 17,
       "kept": 3,
       "status": "ok"
     },
     "Tuổi Trẻ | Giải trí": {
       "feed": "https://tuoitre.vn/rss/giai-tri.rss",
       "fetched": 40,
-      "in_window": 9,
-      "kept": 1,
+      "in_window": 8,
+      "kept": 2,
       "status": "ok"
     },
     "Thanh Niên | Giải trí": {
@@ -996,7 +1004,7 @@
     "Dân Trí | Giải trí": {
       "feed": "https://dantri.com.vn/rss/giai-tri.rss",
       "fetched": 40,
-      "in_window": 9,
+      "in_window": 8,
       "kept": 1,
       "status": "ok"
     },
@@ -1004,14 +1012,14 @@
       "feed": "https://vietnamnet.vn/rss/giai-tri.rss",
       "fetched": 40,
       "in_window": 16,
-      "kept": 4,
+      "kept": 2,
       "status": "ok"
     },
     "Zing News | Giải trí": {
       "feed": "https://zingnews.vn/rss/giai-tri.rss",
       "fetched": 33,
-      "in_window": 15,
-      "kept": 3,
+      "in_window": 14,
+      "kept": 4,
       "status": "ok"
     },
     "Người Lao Động | Giải trí": {
@@ -1031,8 +1039,8 @@
     "VnExpress | Công nghệ": {
       "feed": "https://vnexpress.net/rss/so-hoa.rss",
       "fetched": 40,
-      "in_window": 13,
-      "kept": 1,
+      "in_window": 11,
+      "kept": 2,
       "status": "ok"
     },
     "Tuổi Trẻ | Công nghệ": {
@@ -1045,7 +1053,7 @@
     "Thanh Niên | Công nghệ": {
       "feed": "https://thanhnien.vn/rss/cong-nghe.rss",
       "fetched": 40,
-      "in_window": 14,
+      "in_window": 13,
       "kept": 4,
       "status": "ok"
     },
@@ -1060,13 +1068,13 @@
       "feed": "https://zingnews.vn/rss/cong-nghe.rss",
       "fetched": 19,
       "in_window": 10,
-      "kept": 2,
+      "kept": 1,
       "status": "ok"
     },
     "KhoaHoc.tv | Công nghệ": {
       "feed": "https://khoahoc.tv/rss",
       "fetched": 40,
-      "in_window": 6,
+      "in_window": 5,
       "kept": 3,
       "status": "ok"
     },
@@ -1079,10 +1087,10 @@
     },
     "Người Đưa Tin | Công nghệ": {
       "feed": "https://www.nguoiduatin.vn/rss/cong-nghe.rss",
-      "fetched": 40,
-      "in_window": 3,
+      "fetched": 0,
+      "in_window": 0,
       "kept": 0,
-      "status": "ok"
+      "status": "FAIL: IncompleteRead: IncompleteRead(52436 bytes read)"
     },
     "VnExpress | Đời sống": {
       "feed": "https://vnexpress.net/rss/doi-song.rss",
@@ -1101,14 +1109,14 @@
     "Thanh Niên | Đời sống": {
       "feed": "https://thanhnien.vn/rss/doi-song.rss",
       "fetched": 40,
-      "in_window": 19,
-      "kept": 4,
+      "in_window": 20,
+      "kept": 5,
       "status": "ok"
     },
     "Dân Trí | Đời sống": {
       "feed": "https://dantri.com.vn/rss/doi-song.rss",
       "fetched": 40,
-      "in_window": 8,
+      "in_window": 6,
       "kept": 1,
       "status": "ok"
     },
@@ -1116,13 +1124,13 @@
       "feed": "https://vietnamnet.vn/rss/doi-song.rss",
       "fetched": 40,
       "in_window": 19,
-      "kept": 1,
+      "kept": 2,
       "status": "ok"
     },
     "Zing News | Đời sống": {
       "feed": "https://zingnews.vn/rss/doi-song.rss",
       "fetched": 25,
-      "in_window": 13,
+      "in_window": 12,
       "kept": 2,
       "status": "ok"
     },
@@ -1135,10 +1143,10 @@
     },
     "Người Đưa Tin | Đời sống": {
       "feed": "https://www.nguoiduatin.vn/rss/doi-song.rss",
-      "fetched": 40,
-      "in_window": 20,
-      "kept": 2,
-      "status": "ok"
+      "fetched": 0,
+      "in_window": 0,
+      "kept": 0,
+      "status": "FAIL: IncompleteRead: IncompleteRead(52436 bytes read)"
     }
   }
 }
