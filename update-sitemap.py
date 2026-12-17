@@ -45,9 +45,14 @@ for name in sorted(os.listdir(BAI_DIR)):
     lastmod = dates.get(slug, TODAY)
     dates[slug] = lastmod
     arts.append((slug, title, lastmod))
-    if 'rel="canonical"' not in html and "</title>" in html:
-        canon = f'<link rel="canonical" href="https://diembaomoingay.pages.dev/bai/{name}">'
-        write(path, html.replace("</title>", "</title>\n" + canon, 1))
+    # URL sach: Cloudflare Pages tra 308 tu /bai/<slug>.html sang /bai/<slug>
+    # (200), nen canonical/og:url phai dung URL sach, khong dung .html.
+    new_html = re.sub(r"(diembaomoingay\.pages\.dev/bai/[a-z0-9-]+)\.html", r"\1", html)
+    if 'rel="canonical"' not in new_html and "</title>" in new_html:
+        canon = f'<link rel="canonical" href="https://diembaomoingay.pages.dev/bai/{slug}">'
+        new_html = new_html.replace("</title>", "</title>\n" + canon, 1)
+    if new_html != html:
+        write(path, new_html)
         changed.append(f"bai/{name}")
 
 arts.sort(key=lambda x: x[2], reverse=True)
@@ -61,7 +66,7 @@ lines.append(
 )
 for slug, _title, lastmod in arts:
     lines.append(
-        f"  <url>\n    <loc>https://diembaomoingay.pages.dev/bai/{slug}.html</loc>\n    <lastmod>{lastmod}</lastmod>\n"
+        f"  <url>\n    <loc>https://diembaomoingay.pages.dev/bai/{slug}</loc>\n    <lastmod>{lastmod}</lastmod>\n"
         f"    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>"
 )
 lines.append("</urlset>")
@@ -82,7 +87,7 @@ if os.path.exists(pinned_path):
     try:
         with open(pinned_path, encoding="utf-8") as f:
             for it in json.load(f):
-                m = re.search(r"/bai/([a-z0-9-]+)\.html", it.get("url", ""))
+                m = re.search(r"/bai/([a-z0-9-]+)", it.get("url", ""))
                 if m:
                     pinned_slugs.add(m.group(1))
     except (OSError, ValueError):
@@ -90,7 +95,7 @@ if os.path.exists(pinned_path):
 archive = [(s, t) for s, t, _ in arts if s not in pinned_slugs]
 
 if archive:
-    items = "\n".join(f'      <li><a href="bai/{slug}.html">{title}</a></li>' for slug, title in archive)
+    items = "\n".join(f'      <li><a href="bai/{slug}">{title}</a></li>' for slug, title in archive)
     section = (
         '  <section id="bai-phan-tich" style="max-width:860px;margin:28px auto 8px;padding:0 16px;">\n'
         '    <h2 style="font-size:20px;margin:0 0 10px;">Bài phân tích khác</h2>\n'
