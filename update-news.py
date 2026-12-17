@@ -315,8 +315,10 @@ def main():
         } for it in kept]
         print(f"[{cat}] {len(kept)} tin (từ {len(feeds)} feed)")
 
-    # Mục ghim (pinned.json): chèn lên ĐẦU chuyên mục tương ứng, không tính
-    # vào giới hạn 12 tin/chuyên mục của RSS, loại trùng theo URL với tin RSS.
+    # Mục ghim (pinned.json): từ 17/12/2026 user chốt đưa bài ghim xuống
+    # CUỐI trang — gom vào chuyên mục riêng "Bài phân tích nổi bật" ở cuối
+    # (trang chủ hiển thị tin cập nhật trước, bài ghim sau). Không tính vào
+    # giới hạn 12 tin/chuyên mục của RSS, loại trùng theo URL với tin RSS.
     # Cập nhật tự động KHÔNG BAO GIỜ xóa bài ghim — chỉ 2 quy tắc sau mới gỡ:
     # tối đa 4 bài mới nhất (thêm bài thứ 5 thì gỡ bài cũ nhất kể cả khi chưa
     # đủ 4 ngày), và bài ghim quá 4 ngày kể từ ngày ghim (pinned_on) tự gỡ.
@@ -332,17 +334,19 @@ def main():
             json.dump([{k: v for k, v in p.items() if not k.startswith("_")}
                        for p in remaining], f, ensure_ascii=False, indent=2)
         print(f"[GHIM] đã gỡ {len(pinned) - len(fresh)} mục hết hạn/vượt giới hạn khỏi pinned.json")
-    # Duyệt ngược để giữ đúng thứ tự (mới nhất lên đầu) sau khi insert(0).
-    for pin in reversed(fresh):
-        cat = pin.pop("category", "Thời sự")
+    rss_urls = {it["url"] for items in out_categories.values() for it in items}
+    pin_items = []
+    for pin in fresh:
+        pin.pop("category", None)
         pin.pop("_pin_date", None)
         pin.pop("pinned_on", None)
-        items = out_categories.setdefault(cat, [])
-        if any(it["url"] == pin["url"] for it in items):
+        if pin["url"] in rss_urls:
             print(f"[GHIM] bỏ qua (trùng URL): {pin['title'][:60]}")
             continue
-        items.insert(0, pin)
-        print(f"[GHIM] {cat}: {pin['title'][:60]}")
+        pin_items.append(pin)
+        print(f"[GHIM] Bài phân tích nổi bật: {pin['title'][:60]}")
+    if pin_items:
+        out_categories["Bài phân tích nổi bật"] = pin_items
 
     total = sum(len(v) for v in out_categories.values())
     data = {
