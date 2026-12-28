@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://diembaomoingay.pages.dev/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://diembaomoingay.pages.dev/bai/doi-cong-binh-so-4-viet-nam-thu-khen-lien-hop-quoc-abyei</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://diembaomoingay.pages.dev/bai/viet-nam-hang-23-thai-lan-hang-24-quan-doi-nao-manh-hon</loc>
